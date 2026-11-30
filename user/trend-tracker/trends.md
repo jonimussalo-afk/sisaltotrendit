@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-11-29 11:38 UTC_
+_Päivitetty: 2026-11-30 13:05 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -91,39 +91,78 @@ I’ve been experimenting with Claude AI for marketing workflows over the past y
 
 ## Digiday
 
-### The gaming creator with more than 26 million followers just launched his own holding company
-_Fri, 27 Nov 2026 05:01:00 +0000_
+### D+ Research: Brands’ focus on owned channels wavers for the 2026 holiday season
+_Mon, 30 Nov 2026 05:01:00 +0000_
 
-Cody "Clix" Conrod is a professional Fortnite player with over 26 million followers and nine creator-focused businesses. Now he has his own holdco.
+Brands and retailers are less focused on using their owned physical retail stores and owned e-commerce sites during the 2026 holiday season than they were in 2025.
 
-→ [https://digiday.com/media/the-gaming-creator-with-more-than-26-million-followers-just-launched-his-own-holding-company/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/the-gaming-creator-with-more-than-26-million-followers-just-launched-his-own-holding-company/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/marketing/d-research-brands-focus-on-owned-channels-wavers-for-the-2026-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/d-research-brands-focus-on-owned-channels-wavers-for-the-2026-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Brands race to systematize how to know what makes creator content worth paying for
-_Thu, 26 Nov 2026 05:01:00 +0000_
+### Brands bet big on the manosphere — but are now recalibrating after midterms
+_Mon, 30 Nov 2026 05:01:00 +0000_
 
-As social trends accelerate, brands like General Mills are scoring creator posts for shareability to bridge the gap between organic buzz and paid media.
+Young men’s drift from Trump-era masculinity is forcing brands to rethink macho messaging and toxic tropes.
 
-→ [https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/marketing/brands-bet-big-on-the-manosphere-but-are-now-recalibrating-after-midterms/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/brands-bet-big-on-the-manosphere-but-are-now-recalibrating-after-midterms/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Dick’s Sporting Goods is turning youth sports into a premium ad business
-_Thu, 26 Nov 2026 05:01:00 +0000_
+### A guide to Google’s AI licensing programs for publishers
+_Mon, 30 Nov 2026 05:01:00 +0000_
 
-Dick’s is betting that youth sports can fuel its next phase of ad growth through GameChanger—if it can overcome limits on scale.
+A guide to Google’s growing lineup of publisher AI licensing programs, how they pay for content and which publishers can participate.
 
-→ [https://digiday.com/marketing/dicks-sporting-goods-is-turning-youth-sports-into-a-premium-ad-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/dicks-sporting-goods-is-turning-youth-sports-into-a-premium-ad-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### In Graphic Detail: The GTA 6 creator industrial complex
-_Thu, 26 Nov 2026 05:01:00 +0000_
+### Transparency is rarely delivered on by media agencies, some are trying to change that legacy
+_Mon, 30 Nov 2026 05:01:00 +0000_
 
-A look at how GTA 6 has impacted the creator economy, with stream numbers, viewership, top creators, and organic hype.
+Agencies like Dial-Up Media make transparency on fees a foundational element of their approach to winning clients. Given how rare it is, it seems to be working.
 
-→ [https://digiday.com/media/in-graphic-detail-the-gta-6-creator-industrial-complex/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/in-graphic-detail-the-gta-6-creator-industrial-complex/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media-buying/transparency-is-rarely-delivered-on-by-media-agencies-some-are-trying-to-change-that-legacy/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/transparency-is-rarely-delivered-on-by-media-agencies-some-are-trying-to-change-that-legacy/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Digiday+ Research: A-Frame Brands, Ritual and other brands prioritize new customer acquisition this holiday season
-_Wed, 25 Nov 2026 05:01:00 +0000_
+### Condé Nast strikes AI licensing deal with Meta
+_Mon, 30 Nov 2026 05:01:00 +0000_
 
-As Black Friday Cyber Monday rapidly approaches, brands are most focused on acquiring new customers this holiday season.
+The Condé Nast news comes roughly a year after Meta joined the AI content licensing fray with publishers.
 
-→ [https://digiday.com/marketing/digiday-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/digiday-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+---
+
+## MarTech
+
+### The more AI can do, the more marketers need to know
+_Wed, 25 Nov 2026 13:18:00 +0000_
+
+Faster execution comes with new risks. Here's why marketers need strategic thinking, AI guardrails, and technical knowledge to make better decisions. The post The more AI can do, the more marketers need to know appeared first on MarTech .
+
+→ [https://martech.org/the-more-ai-can-do-the-more-marketers-need-to-know/](https://martech.org/the-more-ai-can-do-the-more-marketers-need-to-know/)
+
+### How to create expert content your competitors can’t copy
+_Wed, 25 Nov 2026 13:18:00 +0000_
+
+Use video interviews to capture the professional judgment, real customer stories, and personal perspectives that AI cannot provide. The post How to create expert content your competitors can’t copy appeared first on MarTech .
+
+→ [https://martech.org/how-to-create-expert-content-your-competitors-cant-copy/](https://martech.org/how-to-create-expert-content-your-competitors-cant-copy/)
+
+### The latest AI-powered martech news and releases
+_Wed, 25 Nov 2026 13:02:00 +0000_
+
+Does anyone like the chatbots on B2B websites? They're nothing more than over-powered search bars, but somehow nowhere near as useful. The post The latest AI-powered martech news and releases appeared first on MarTech .
+
+→ [https://martech.org/the-latest-ai-powered-martech-news-and-releases/](https://martech.org/the-latest-ai-powered-martech-news-and-releases/)
+
+### What you need to know about ChatGPT ads vs. Google Ads
+_Tue, 24 Nov 2026 13:55:41 +0000_
+
+B2B tests show comparable CPCs to Google but weaker engagement, limited conversions, and less control of targeting and optimization. The post What you need to know about ChatGPT ads vs. Google Ads appeared first on MarTech .
+
+→ [https://martech.org/what-you-need-to-know-about-chatgpt-ads-vs-google-ads/](https://martech.org/what-you-need-to-know-about-chatgpt-ads-vs-google-ads/)
+
+### 3 ways neglecting your brand undermines sales
+_Tue, 24 Nov 2026 13:49:37 +0000_
+
+Skipping brand building doesn't save money. It creates marketing debt that makes generating sales harder and costlier when you need them most. The post 3 ways neglecting your brand undermines sales appeared first on MarTech .
+
+→ [https://martech.org/3-ways-neglecting-your-brand-undermines-sales/](https://martech.org/3-ways-neglecting-your-brand-undermines-sales/)
 
 ---
