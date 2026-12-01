@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-11-30 13:05 UTC_
+_Päivitetty: 2026-12-01 20:35 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,20 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### The best way I use AI as a writer isn’t to write: My year of testing AI-assisted fact-checking
+_Tue, 01 Dec 2026 13:30:02 GMT_
+
+That generative AI hallucinates is both a common criticism among AI skeptics and a constant concern for me as a writer and pedant. But equally vexing is my own propensity for making mistakes. I get tired and distracted, squeezed by impending deadlines. I stare at drafts for so long that I stop seeing the paragraphs for the words. No amount of…
+
+→ [https://blog.hubspot.com/marketing/ai-fact-checking-for-writers](https://blog.hubspot.com/marketing/ai-fact-checking-for-writers)
+
+### AEO content strategy: How we brief writers differently
+_Mon, 30 Nov 2026 14:30:02 GMT_
+
+An AEO content strategy is a plan for creating content that answer engines like ChatGPT and Google AI Overviews can find, understand, and easily cite. At HubSpot, our briefs now include section-by-section outlines, defined entities, and an answer-first structure, built from visibility data in HubSpot AEO.
+
+→ [https://blog.hubspot.com/marketing/aeo-content-strategy](https://blog.hubspot.com/marketing/aeo-content-strategy)
+
 ### CRM for political campaigns: Key terms and FAQs answered
 _Tue, 24 Nov 2026 19:40:04 GMT_
 
@@ -73,96 +87,82 @@ If you’ve yet to understand Claude Cowork skills, let me help you out: Claude 
 
 → [https://blog.hubspot.com/marketing/claude-cowork-skills](https://blog.hubspot.com/marketing/claude-cowork-skills)
 
-### How to track your brand's visibility in AI search [2026]
-_Tue, 17 Nov 2026 13:50:04 GMT_
-
-Marketers need to know how to track brand visibility in AI search because search has changed. AI-generated answers now show up earlier in the discovery journey, often before a traditional search result. In 2025, nearly a third of Gen Z consumers (31%) defaulted to chatbots or AI to find information online, according to HubSpot’s 2025 AI Trends for…
-
-→ [https://blog.hubspot.com/marketing/brand-visibility-ai-search](https://blog.hubspot.com/marketing/brand-visibility-ai-search)
-
-### Claude AI for marketing: How teams use it with HubSpot
-_Mon, 16 Nov 2026 13:55:04 GMT_
-
-I’ve been experimenting with Claude AI for marketing workflows over the past year, and it’s now my go-to assistant. In this field, AI use is close to universal: 98% of marketing teams use it in some way, according to HubSpot’s State of AI in Marketing report . For campaign marketers, that might look like turning a product announcement into a week…
-
-→ [https://blog.hubspot.com/marketing/claude-for-marketing](https://blog.hubspot.com/marketing/claude-for-marketing)
-
 ---
 
 ## Digiday
 
-### D+ Research: Brands’ focus on owned channels wavers for the 2026 holiday season
-_Mon, 30 Nov 2026 05:01:00 +0000_
+### Why mobile’s biggest holiday opportunities come after the shopping rush
+_Tue, 01 Dec 2026 18:58:00 +0000_
 
-Brands and retailers are less focused on using their owned physical retail stores and owned e-commerce sites during the 2026 holiday season than they were in 2025.
+Partner insights from DT For advertisers, the holiday season is largely synonymous with shopping. Black Friday, Cyber Monday and the weeks leading up to Christmas dominate media plans as brands compete to capture consumer demand during one of the year&#8217;s most important periods commercially. Mobile activity follows a different pattern,…
 
-→ [https://digiday.com/marketing/d-research-brands-focus-on-owned-channels-wavers-for-the-2026-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/d-research-brands-focus-on-owned-channels-wavers-for-the-2026-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/sponsored/why-mobiles-biggest-holiday-opportunities-come-after-the-shopping-rush/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/why-mobiles-biggest-holiday-opportunities-come-after-the-shopping-rush/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Brands bet big on the manosphere — but are now recalibrating after midterms
-_Mon, 30 Nov 2026 05:01:00 +0000_
+### The Trade Desk debuts Open Measurement, hoping it will move the needle on where advertisers’ spend should go
+_Tue, 01 Dec 2026 14:00:00 +0000_
 
-Young men’s drift from Trump-era masculinity is forcing brands to rethink macho messaging and toxic tropes.
+Free attribution tools and purchase data give the DSP a new way to make its case to advertisers, but battling Amazon and Google will take more than a better read on sales.
 
-→ [https://digiday.com/marketing/brands-bet-big-on-the-manosphere-but-are-now-recalibrating-after-midterms/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/brands-bet-big-on-the-manosphere-but-are-now-recalibrating-after-midterms/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### A guide to Google’s AI licensing programs for publishers
-_Mon, 30 Nov 2026 05:01:00 +0000_
+### Google expands AI search click data to publishers globally
+_Tue, 01 Dec 2026 13:30:00 +0000_
 
-A guide to Google’s growing lineup of publisher AI licensing programs, how they pay for content and which publishers can participate.
+Google is releasing Search Console data globally showing how often users click through to publishers’ sites from AI Overviews and AI Mode.
 
-→ [https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Transparency is rarely delivered on by media agencies, some are trying to change that legacy
-_Mon, 30 Nov 2026 05:01:00 +0000_
+### Ad Tech Briefing: CTV ad costs rose nearly 20% in Q3 after adjusting for quality
+_Tue, 01 Dec 2026 05:01:00 +0000_
 
-Agencies like Dial-Up Media make transparency on fees a foundational element of their approach to winning clients. Given how rare it is, it seems to be working.
+The ANA’s latest programmatic transparency benchmark highlights growing measurement gaps in streaming TV, rising ad tech fees and a widening performance divide between advertisers.
 
-→ [https://digiday.com/media-buying/transparency-is-rarely-delivered-on-by-media-agencies-some-are-trying-to-change-that-legacy/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/transparency-is-rarely-delivered-on-by-media-agencies-some-are-trying-to-change-that-legacy/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media-buying/ad-tech-briefing-ctv-ad-costs-rose-nearly-20-in-q3-after-adjusting-for-quality/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/ad-tech-briefing-ctv-ad-costs-rose-nearly-20-in-q3-after-adjusting-for-quality/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Condé Nast strikes AI licensing deal with Meta
-_Mon, 30 Nov 2026 05:01:00 +0000_
+### How Sports Illustrated’s owner is using AI to find new business opportunities
+_Tue, 01 Dec 2026 05:01:00 +0000_
 
-The Condé Nast news comes roughly a year after Meta joined the AI content licensing fray with publishers.
+Sports Illustrated owner Authentic Brands Group is using its own AI-powered terminal to unlock new licensing revenue opportunities.
 
-→ [https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media/how-sports-illustrateds-owner-is-using-ai-to-find-licensing-opportunities/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/how-sports-illustrateds-owner-is-using-ai-to-find-licensing-opportunities/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
 ## MarTech
 
-### The more AI can do, the more marketers need to know
-_Wed, 25 Nov 2026 13:18:00 +0000_
+### Email marketing faces a reckoning with AI in 2027
+_Tue, 01 Dec 2026 13:56:00 +0000_
 
-Faster execution comes with new risks. Here's why marketers need strategic thinking, AI guardrails, and technical knowledge to make better decisions. The post The more AI can do, the more marketers need to know appeared first on MarTech .
+AI makes campaigns easier to produce, but threatens inbox placement, engagement data reliability, and regulatory compliance. The post Email marketing faces a reckoning with AI in 2027 appeared first on MarTech .
 
-→ [https://martech.org/the-more-ai-can-do-the-more-marketers-need-to-know/](https://martech.org/the-more-ai-can-do-the-more-marketers-need-to-know/)
+→ [https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/](https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/)
 
-### How to create expert content your competitors can’t copy
-_Wed, 25 Nov 2026 13:18:00 +0000_
+### Why adding marketing priorities means dropping others
+_Tue, 01 Dec 2026 13:33:00 +0000_
 
-Use video interviews to capture the professional judgment, real customer stories, and personal perspectives that AI cannot provide. The post How to create expert content your competitors can’t copy appeared first on MarTech .
+Reassess marketing commitments against business goals, expected impact, and team capacity to make room for higher-priority initiatives. The post Why adding marketing priorities means dropping others appeared first on MarTech .
 
-→ [https://martech.org/how-to-create-expert-content-your-competitors-cant-copy/](https://martech.org/how-to-create-expert-content-your-competitors-cant-copy/)
+→ [https://martech.org/why-adding-marketing-priorities-means-dropping-others/](https://martech.org/why-adding-marketing-priorities-means-dropping-others/)
 
-### The latest AI-powered martech news and releases
-_Wed, 25 Nov 2026 13:02:00 +0000_
+### How to use customer segmentation to manage price increases
+_Tue, 01 Dec 2026 13:28:00 +0000_
 
-Does anyone like the chatbots on B2B websites? They're nothing more than over-powered search bars, but somehow nowhere near as useful. The post The latest AI-powered martech news and releases appeared first on MarTech .
+Protect your margins by predicting who’ll accept a higher price, who needs a smaller increase, and who’s too valuable to lose. The post How to use customer segmentation to manage price increases appeared first on MarTech .
 
-→ [https://martech.org/the-latest-ai-powered-martech-news-and-releases/](https://martech.org/the-latest-ai-powered-martech-news-and-releases/)
+→ [https://martech.org/how-to-use-customer-segmentation-to-manage-price-increases/](https://martech.org/how-to-use-customer-segmentation-to-manage-price-increases/)
 
-### What you need to know about ChatGPT ads vs. Google Ads
-_Tue, 24 Nov 2026 13:55:41 +0000_
+### Dear CMO, you’ve optimized martech for IT, not growth
+_Tue, 01 Dec 2026 13:22:00 +0000_
 
-B2B tests show comparable CPCs to Google but weaker engagement, limited conversions, and less control of targeting and optimization. The post What you need to know about ChatGPT ads vs. Google Ads appeared first on MarTech .
+AI will amplify the decisions you've already made about your martech stack. That's an advantage for some companies and a liability for others. The post Dear CMO, you&#8217;ve optimized martech for IT, not growth appeared first on MarTech .
 
-→ [https://martech.org/what-you-need-to-know-about-chatgpt-ads-vs-google-ads/](https://martech.org/what-you-need-to-know-about-chatgpt-ads-vs-google-ads/)
+→ [https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/](https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/)
 
-### 3 ways neglecting your brand undermines sales
-_Tue, 24 Nov 2026 13:49:37 +0000_
+### Stop trying to write the perfect AI prompt
+_Tue, 01 Dec 2026 13:04:00 +0000_
 
-Skipping brand building doesn't save money. It creates marketing debt that makes generating sales harder and costlier when you need them most. The post 3 ways neglecting your brand undermines sales appeared first on MarTech .
+Apply a 4-step iterative approach that helps marketers refine outputs, uncover missing requirements, and improve campaign performance. The post Stop trying to write the perfect AI prompt appeared first on MarTech .
 
-→ [https://martech.org/3-ways-neglecting-your-brand-undermines-sales/](https://martech.org/3-ways-neglecting-your-brand-undermines-sales/)
+→ [https://martech.org/stop-trying-to-write-the-perfect-ai-prompt/](https://martech.org/stop-trying-to-write-the-perfect-ai-prompt/)
 
 ---
