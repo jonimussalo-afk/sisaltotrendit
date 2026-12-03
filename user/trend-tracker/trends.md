@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-01 20:35 UTC_
+_Päivitetty: 2026-12-03 01:46 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,20 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### Conversational ads: What they are and how they work
+_Wed, 02 Dec 2026 13:55:02 GMT_
+
+Conversational ads are paid advertising experiences that invite people into a two-way conversation through messaging apps, guided questions, or AI-powered interactions. In September 2026, the CDP Institute reported that ChatGPT was testing ads connecting users with branded AI agents, reflecting the format’s continued evolution.
+
+→ [https://blog.hubspot.com/marketing/conversational-ads](https://blog.hubspot.com/marketing/conversational-ads)
+
+### How to plan a marketing campaign with AI: Step by step
+_Wed, 02 Dec 2026 13:30:02 GMT_
+
+To plan a marketing campaign with AI, start with connected customer and performance data, set one measurable objective, and let AI draft the segments, offers, channels, and workflows. Then have a named person review every stage before launch and measure results against a baseline. AI campaign planning speeds up the drafting and analysis, but your…
+
+→ [https://blog.hubspot.com/marketing/ai-campaign-planning](https://blog.hubspot.com/marketing/ai-campaign-planning)
+
 ### The best way I use AI as a writer isn’t to write: My year of testing AI-assisted fact-checking
 _Tue, 01 Dec 2026 13:30:02 GMT_
 
@@ -73,62 +87,76 @@ A political campaign CRM is a system for managing supporter relationships and co
 
 → [https://blog.hubspot.com/marketing/crm-for-political-campaigns](https://blog.hubspot.com/marketing/crm-for-political-campaigns)
 
-### AI search volatility: What it means for your traffic
-_Fri, 20 Nov 2026 13:30:06 GMT_
-
-For SEO managers, volatility is nothing new (Google has been hitting us with algorithm update surprises for years). But AI search volatility adds a new layer of complexity. Plenty of teams have a stake in those swings: In HubSpot’s State of AEO report , 58% of marketers said their organizations were optimizing content specifically for answer…
-
-→ [https://blog.hubspot.com/marketing/ai-search-volatility](https://blog.hubspot.com/marketing/ai-search-volatility)
-
-### Claude Cowork skills: How they work and what to build
-_Thu, 19 Nov 2026 13:30:03 GMT_
-
-If you’ve yet to understand Claude Cowork skills, let me help you out: Claude Cowork is a mode that can access your desktop files and complete tasks for you. A skill is a set of instructions that tell Claude exactly how to perform a specific workflow. When combined, the two can boost your productivity in a way that Claude Chat alone cannot.
-
-→ [https://blog.hubspot.com/marketing/claude-cowork-skills](https://blog.hubspot.com/marketing/claude-cowork-skills)
-
 ---
 
 ## Digiday
 
-### Why mobile’s biggest holiday opportunities come after the shopping rush
-_Tue, 01 Dec 2026 18:58:00 +0000_
+### How CPG brands use AI to produce campaign-ready assets at scale
+_Wed, 02 Dec 2026 19:44:50 +0000_
 
-Partner insights from DT For advertisers, the holiday season is largely synonymous with shopping. Black Friday, Cyber Monday and the weeks leading up to Christmas dominate media plans as brands compete to capture consumer demand during one of the year&#8217;s most important periods commercially. Mobile activity follows a different pattern,…
+Partner insights from Rocketium Before MegaFood changed its creative production process, making paid-media variations for just 15 products took more than 80 hours. The whole-food supplement brand still needed product detail pages, Amazon content and retailer-specific creative. Even with a campaign idea approved, turning it into everything the…
 
-→ [https://digiday.com/sponsored/why-mobiles-biggest-holiday-opportunities-come-after-the-shopping-rush/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/why-mobiles-biggest-holiday-opportunities-come-after-the-shopping-rush/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### The Trade Desk debuts Open Measurement, hoping it will move the needle on where advertisers’ spend should go
-_Tue, 01 Dec 2026 14:00:00 +0000_
+### OpenAI hasn’t ruled out ads in ‘dots’, its always-on AI assistant
+_Wed, 02 Dec 2026 14:30:00 +0000_
 
-Free attribution tools and purchase data give the DSP a new way to make its case to advertisers, but battling Amazon and Google will take more than a better read on sales.
+OpenAI said it's prioritising the organic experience for now, but hasn't ruled out commercial placements in the assistant's suggestions.
 
-→ [https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Google expands AI search click data to publishers globally
-_Tue, 01 Dec 2026 13:30:00 +0000_
+### Future of TV Briefing: The creator economy isn’t getting a measurement currency for brand deals anytime soon
+_Wed, 02 Dec 2026 05:01:00 +0000_
 
-Google is releasing Search Console data globally showing how often users click through to publishers’ sites from AI Overviews and AI Mode.
+This week’s Future of TV Briefing looks at the IAB’s decision to drop plans to issue measurement currency guidelines for brand-creator deals and instead focusing on defining a view.
 
-→ [https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/future-of-tv/future-of-tv-briefing-the-creator-economy-isnt-getting-a-measurement-currency-for-brand-deals-anytime-soon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/future-of-tv/future-of-tv-briefing-the-creator-economy-isnt-getting-a-measurement-currency-for-brand-deals-anytime-soon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Ad Tech Briefing: CTV ad costs rose nearly 20% in Q3 after adjusting for quality
-_Tue, 01 Dec 2026 05:01:00 +0000_
+### TikTok Shop shines during the Black Friday weekend
+_Wed, 02 Dec 2026 05:01:00 +0000_
 
-The ANA’s latest programmatic transparency benchmark highlights growing measurement gaps in streaming TV, rising ad tech fees and a widening performance divide between advertisers.
+After years of experimenting on the platform, major companies from Best Buy to Ulta officially invested in TikTok Shop storefronts ahead of the holiday season.
 
-→ [https://digiday.com/media-buying/ad-tech-briefing-ctv-ad-costs-rose-nearly-20-in-q3-after-adjusting-for-quality/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/ad-tech-briefing-ctv-ad-costs-rose-nearly-20-in-q3-after-adjusting-for-quality/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### How Sports Illustrated’s owner is using AI to find new business opportunities
-_Tue, 01 Dec 2026 05:01:00 +0000_
+### Why ad exchanges are making room for bidders
+_Wed, 02 Dec 2026 05:01:00 +0000_
 
-Sports Illustrated owner Authentic Brands Group is using its own AI-powered terminal to unlock new licensing revenue opportunities.
+PubMatic preps a charm offensive on niche DSPs, touting Decision Fabric's ability to lower CPMs.
 
-→ [https://digiday.com/media/how-sports-illustrateds-owner-is-using-ai-to-find-licensing-opportunities/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/how-sports-illustrateds-owner-is-using-ai-to-find-licensing-opportunities/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media-buying/why-ad-exchanges-are-making-room-for-bidders/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/why-ad-exchanges-are-making-room-for-bidders/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
 ## MarTech
+
+### The CDP space shifts again, as Zeta Global acquires Tealium
+_Wed, 02 Dec 2026 22:38:54 +0000_
+
+To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better. The post The CDP space shifts again, as Zeta Global acquires Tealium appeared first on MarTech .
+
+→ [https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/](https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/)
+
+### 4 soft skills critical for SEOs in 2027
+_Wed, 02 Dec 2026 15:53:44 +0000_
+
+AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart. The post 4 soft skills critical for SEOs in 2027 appeared first on MarTech .
+
+→ [https://martech.org/4-soft-skills-critical-for-seos-in-2027/](https://martech.org/4-soft-skills-critical-for-seos-in-2027/)
+
+### What it really costs to reach someone else’s audience
+_Wed, 02 Dec 2026 13:49:00 +0000_
+
+Influencers, PR, and native advertising can expand your reach, but access comes with trade-offs in credibility, control, and trust. The post What it really costs to reach someone else’s audience appeared first on MarTech .
+
+→ [https://martech.org/what-it-really-costs-to-reach-someone-elses-audience/](https://martech.org/what-it-really-costs-to-reach-someone-elses-audience/)
+
+### Your customer journey wasn’t built for AI assistants
+_Wed, 02 Dec 2026 13:45:00 +0000_
+
+As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales. The post Your customer journey wasn’t built for AI assistants appeared first on MarTech .
+
+→ [https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/](https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/)
 
 ### Email marketing faces a reckoning with AI in 2027
 _Tue, 01 Dec 2026 13:56:00 +0000_
@@ -136,33 +164,5 @@ _Tue, 01 Dec 2026 13:56:00 +0000_
 AI makes campaigns easier to produce, but threatens inbox placement, engagement data reliability, and regulatory compliance. The post Email marketing faces a reckoning with AI in 2027 appeared first on MarTech .
 
 → [https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/](https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/)
-
-### Why adding marketing priorities means dropping others
-_Tue, 01 Dec 2026 13:33:00 +0000_
-
-Reassess marketing commitments against business goals, expected impact, and team capacity to make room for higher-priority initiatives. The post Why adding marketing priorities means dropping others appeared first on MarTech .
-
-→ [https://martech.org/why-adding-marketing-priorities-means-dropping-others/](https://martech.org/why-adding-marketing-priorities-means-dropping-others/)
-
-### How to use customer segmentation to manage price increases
-_Tue, 01 Dec 2026 13:28:00 +0000_
-
-Protect your margins by predicting who’ll accept a higher price, who needs a smaller increase, and who’s too valuable to lose. The post How to use customer segmentation to manage price increases appeared first on MarTech .
-
-→ [https://martech.org/how-to-use-customer-segmentation-to-manage-price-increases/](https://martech.org/how-to-use-customer-segmentation-to-manage-price-increases/)
-
-### Dear CMO, you’ve optimized martech for IT, not growth
-_Tue, 01 Dec 2026 13:22:00 +0000_
-
-AI will amplify the decisions you've already made about your martech stack. That's an advantage for some companies and a liability for others. The post Dear CMO, you&#8217;ve optimized martech for IT, not growth appeared first on MarTech .
-
-→ [https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/](https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/)
-
-### Stop trying to write the perfect AI prompt
-_Tue, 01 Dec 2026 13:04:00 +0000_
-
-Apply a 4-step iterative approach that helps marketers refine outputs, uncover missing requirements, and improve campaign performance. The post Stop trying to write the perfect AI prompt appeared first on MarTech .
-
-→ [https://martech.org/stop-trying-to-write-the-perfect-ai-prompt/](https://martech.org/stop-trying-to-write-the-perfect-ai-prompt/)
 
 ---
