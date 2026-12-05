@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-04 03:58 UTC_
+_Päivitetty: 2026-12-05 11:36 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,20 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### CRM with email automation for movers, explained
+_Fri, 04 Dec 2026 13:30:02 GMT_
+
+A CRM with email automation for a moving company records quote requests, tracks potential jobs, and sends emails when a contact or deal meets predefined conditions. It can acknowledge inquiries, follow up after estimates, remind booked customers how to prepare, and request reviews after moves are completed.
+
+→ [https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company](https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company)
+
+### How to find keywords in Google Analytics 4 (GA4 guide)
+_Fri, 04 Dec 2026 13:30:01 GMT_
+
+Google Analytics 4 (GA4) doesn’t show the organic search queries people type into Google on its own. To find those keywords in Google Analytics, connect a verified Google Search Console property to a GA4 web data stream, then publish the Search Console report collection in GA4.
+
+→ [https://blog.hubspot.com/marketing/find-keywords-google-analytics](https://blog.hubspot.com/marketing/find-keywords-google-analytics)
+
 ### How to improve brand visibility in AI search: 8 data-backed content changes to try
 _Thu, 03 Dec 2026 13:30:02 GMT_
 
@@ -73,23 +87,37 @@ Conversational ads are paid advertising experiences that invite people into a tw
 
 → [https://blog.hubspot.com/marketing/conversational-ads](https://blog.hubspot.com/marketing/conversational-ads)
 
-### How to plan a marketing campaign with AI: Step by step
-_Wed, 02 Dec 2026 13:30:02 GMT_
-
-To plan a marketing campaign with AI, start with connected customer and performance data, set one measurable objective, and let AI draft the segments, offers, channels, and workflows. Then have a named person review every stage before launch and measure results against a baseline. AI campaign planning speeds up the drafting and analysis, but your…
-
-→ [https://blog.hubspot.com/marketing/ai-campaign-planning](https://blog.hubspot.com/marketing/ai-campaign-planning)
-
-### The best way I use AI as a writer isn’t to write: My year of testing AI-assisted fact-checking
-_Tue, 01 Dec 2026 13:30:02 GMT_
-
-That generative AI hallucinates is both a common criticism among AI skeptics and a constant concern for me as a writer and pedant. But equally vexing is my own propensity for making mistakes. I get tired and distracted, squeezed by impending deadlines. I stare at drafts for so long that I stop seeing the paragraphs for the words. No amount of…
-
-→ [https://blog.hubspot.com/marketing/ai-fact-checking-for-writers](https://blog.hubspot.com/marketing/ai-fact-checking-for-writers)
-
 ---
 
 ## Digiday
+
+### What 2026’s holiday campaigns reveal about the future of creator marketing
+_Fri, 04 Dec 2026 05:01:00 +0000_
+
+How brands are the creator marketing holiday season signals broader changes coming in the creator economy next year.
+
+→ [https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Brands look to first-party sports data to back up sponsorship outlays
+_Fri, 04 Dec 2026 05:01:00 +0000_
+
+Advertisers like Chase are adopting standardized means of evaluating sponsorship ROI. That’s pushing sports teams to sharpen their offer to prospective brand partners.
+
+→ [https://digiday.com/marketing/brands-look-to-first-party-sports-data-to-back-up-sponsorship-outlays/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/brands-look-to-first-party-sports-data-to-back-up-sponsorship-outlays/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### As AI shopping assistants multiply, retailers race to take back the purchase funnel
+_Fri, 04 Dec 2026 05:01:00 +0000_
+
+Retailers are launching AI shopping bots to reclaim discovery from ChatGPT-style agents and monetize new ad slots.
+
+→ [https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Future of Marketing Briefing: Brands are using Christmas to pilot microdramas
+_Fri, 04 Dec 2026 05:01:00 +0000_
+
+At PIM Brands, creators are a standing part of the media plan, and the company’s marketers sort them by the brief.
+
+→ [https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ### Why the post-click experience is performance marketing’s next frontier
 _Thu, 03 Dec 2026 18:48:35 +0000_
@@ -98,37 +126,37 @@ Michael Rubenstein, co-founder and co-CEO, Firsthand For years, performance mark
 
 → [https://digiday.com/sponsored/why-the-post-click-experience-is-performance-marketings-next-frontier/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/why-the-post-click-experience-is-performance-marketings-next-frontier/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### What Zeta’s record Tealium deal says about its M&A strategy and martech in the era of a two-track internet
-_Thu, 03 Dec 2026 14:30:14 +0000_
-
-Zeta’s proposed purchase of Tealium for up to $725 million would take it deeper into the systems companies use to manage their own customer data.
-
-→ [https://digiday.com/marketing/what-zetas-record-tealium-deal-says-about-its-ma-strategy-and-martech-in-the-era-of-a-two-track-internet/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/what-zetas-record-tealium-deal-says-about-its-ma-strategy-and-martech-in-the-era-of-a-two-track-internet/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### For Geico, the ‘e’ in GEO stands for entertainment
-_Thu, 03 Dec 2026 05:01:00 +0000_
-
-Geico marketing exec Sialoren Spaulding said the insurer brand hopes to meet zero-click challenges through better brand advertising.
-
-→ [https://digiday.com/marketing/for-geico-the-e-in-geo-stands-for-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/for-geico-the-e-in-geo-stands-for-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Brands and retailers are taking a full-funnel approach to Reddit holiday advertising this BFCM
-_Thu, 03 Dec 2026 05:01:00 +0000_
-
-Advertisers have run ads on Reddit for years, but more and more, they’re using the platform as a full-funnel tool for the holidays.
-
-→ [https://digiday.com/media/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### GTA 6 is a creator-marketing juggernaut, but brand safety fears keep sponsors cautious
-_Thu, 03 Dec 2026 05:01:00 +0000_
-
-GTA 6 is a driving record-breaking organic traffic, but brand safety concerns are making sponsored content more scare.
-
-→ [https://digiday.com/media/gta-6-is-a-creator-marketing-juggernaut-but-brand-safety-fears-keep-sponsors-cautious/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/gta-6-is-a-creator-marketing-juggernaut-but-brand-safety-fears-keep-sponsors-cautious/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
 ---
 
 ## MarTech
+
+### MOps must move from context to coherence in 2027
+_Fri, 04 Dec 2026 14:57:13 +0000_
+
+AI is pulling marketing's strategic and execution layers apart, exposing gaps that today's martech stack isn't equipped to close. The post MOps must move from context to coherence in 2027 appeared first on MarTech .
+
+→ [https://martech.org/mops-must-move-from-context-to-coherence-in-2027/](https://martech.org/mops-must-move-from-context-to-coherence-in-2027/)
+
+### Agentic AI could bring programmatic back to its roots in 2027
+_Fri, 04 Dec 2026 13:41:00 +0000_
+
+Expect renewed interest in curated inventory, more direct relationships with publishers, and fewer barriers to entry for smaller advertisers. The post Agentic AI could bring programmatic back to its roots in 2027 appeared first on MarTech .
+
+→ [https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/](https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/)
+
+### AI can predict customer behavior, but can your organization act on it?
+_Fri, 04 Dec 2026 13:31:00 +0000_
+
+Predictive intelligence is only as valuable as your ability to act on it. For many businesses, that's where the real problem begins. The post AI can predict customer behavior, but can your organization act on it? appeared first on MarTech .
+
+→ [https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/](https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/)
+
+### Consumers want the human touch from brands more than ever
+_Fri, 04 Dec 2026 13:13:00 +0000_
+
+In the age of AI, imperfection, physical touch, and in-store matter more than ever. And younger shoppers love the novelty of offers via snail mail. The post Consumers want the human touch from brands more than ever appeared first on MarTech .
+
+→ [https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/](https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/)
 
 ### 3 opportunities to close the AI value gap in marketing
 _Thu, 03 Dec 2026 15:28:47 +0000_
@@ -136,33 +164,5 @@ _Thu, 03 Dec 2026 15:28:47 +0000_
 Takeaways from MAICON explore how marketers can turn AI experimentation into business results, develop new skills, and rethink the role of analytics. The post 3 opportunities to close the AI value gap in marketing appeared first on MarTech .
 
 → [https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/](https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/)
-
-### The latest AI-powered martech news and releases
-_Thu, 03 Dec 2026 15:20:13 +0000_
-
-OpenAI says ChatGPT is 20% the size of Google. Rand Fishkin takes a closer look at the math and finds some rather generous accounting. The post The latest AI-powered martech news and releases appeared first on MarTech .
-
-→ [https://martech.org/the-latest-ai-powered-martech-news-and-releases/](https://martech.org/the-latest-ai-powered-martech-news-and-releases/)
-
-### 5 strategic decisions to track across channels
-_Thu, 03 Dec 2026 13:01:00 +0000_
-
-A consistent framework for tracking audience, message, creative, funnel stage, and product benefits helps turn campaign results into actionable customer insights. The post 5 strategic decisions to track across channels appeared first on MarTech .
-
-→ [https://martech.org/5-strategic-decisions-to-track-across-channels/](https://martech.org/5-strategic-decisions-to-track-across-channels/)
-
-### The CDP space shifts again, as Zeta Global acquires Tealium
-_Wed, 02 Dec 2026 22:38:54 +0000_
-
-To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better. The post The CDP space shifts again, as Zeta Global acquires Tealium appeared first on MarTech .
-
-→ [https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/](https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/)
-
-### 4 soft skills critical for SEOs in 2027
-_Wed, 02 Dec 2026 15:53:44 +0000_
-
-AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart. The post 4 soft skills critical for SEOs in 2027 appeared first on MarTech .
-
-→ [https://martech.org/4-soft-skills-critical-for-seos-in-2027/](https://martech.org/4-soft-skills-critical-for-seos-in-2027/)
 
 ---
