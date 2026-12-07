@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-06 11:30 UTC_
+_Päivitetty: 2026-12-07 12:50 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -91,40 +91,40 @@ Conversational ads are paid advertising experiences that invite people into a tw
 
 ## Digiday
 
-### What 2026’s holiday campaigns reveal about the future of creator marketing
-_Fri, 04 Dec 2026 05:01:00 +0000_
+### Media Buying Briefing: Social and search are set to rise in 2027 even as global ad spending cools
+_Mon, 07 Dec 2026 05:01:00 +0000_
 
-How brands are the creator marketing holiday season signals broader changes coming in the creator economy next year.
+Multiple forecasts suggest global investment in media to grow 7-8.5% next year, as historically high ad spend cools off.
 
-→ [https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Brands look to first-party sports data to back up sponsorship outlays
-_Fri, 04 Dec 2026 05:01:00 +0000_
+### Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner
+_Mon, 07 Dec 2026 05:01:00 +0000_
 
-Advertisers like Chase are adopting standardized means of evaluating sponsorship ROI. That’s pushing sports teams to sharpen their offer to prospective brand partners.
+Ulta Beauty joins a growing number of retailers and brands with professional sports partnerships.
 
-→ [https://digiday.com/marketing/brands-look-to-first-party-sports-data-to-back-up-sponsorship-outlays/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/brands-look-to-first-party-sports-data-to-back-up-sponsorship-outlays/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/marketing/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### As AI shopping assistants multiply, retailers race to take back the purchase funnel
-_Fri, 04 Dec 2026 05:01:00 +0000_
+### TikTok’s impressions and creator-led sales tell different stories
+_Mon, 07 Dec 2026 05:01:00 +0000_
 
-Retailers are launching AI shopping bots to reclaim discovery from ChatGPT-style agents and monetize new ad slots.
+Creators and measurement companies are saying impressions are down, but creator sales are up. What odes this mean for the platform's future?
 
-→ [https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media/tiktoks-impressions-and-creator-led-sales-tell-different-stories/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/tiktoks-impressions-and-creator-led-sales-tell-different-stories/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Future of Marketing Briefing: Brands are using Christmas to pilot microdramas
-_Fri, 04 Dec 2026 05:01:00 +0000_
+### ‘Performance CTV is bullshit’: Overheard at the Digiday Programmatic Marketing Summit
+_Mon, 07 Dec 2026 05:01:00 +0000_
 
-At PIM Brands, creators are a standing part of the media plan, and the company’s marketers sort them by the brief.
+Return on ad spend has been great for platforms like Google and Facebook, but it’s become a problem for programmatic marketers.
 
-→ [https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Why the post-click experience is performance marketing’s next frontier
-_Thu, 03 Dec 2026 18:48:35 +0000_
+### Velocity Media Group aims to consolidate small DOOH platforms and taps John Partilla as CEO
+_Mon, 07 Dec 2026 05:01:00 +0000_
 
-Michael Rubenstein, co-founder and co-CEO, Firsthand For years, performance marketers have gotten increasingly sophisticated at finding and acquiring customers. They&#8217;ve optimized audiences, bids, creative and campaigns to better capture consumer intent. Yet the moment someone clicks, much of that intelligence gets left behind. Even the most…
+The new company plans to consolidate and scale several DOOH firms into one sellable option to make it easier for agencies and brands.
 
-→ [https://digiday.com/sponsored/why-the-post-click-experience-is-performance-marketings-next-frontier/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/why-the-post-click-experience-is-performance-marketings-next-frontier/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
