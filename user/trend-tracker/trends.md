@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-07 12:50 UTC_
+_Päivitetty: 2026-12-08 14:00 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,20 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### AI agent integrations: How to connect, sync, and monitor
+_Mon, 07 Dec 2026 16:00:02 GMT_
+
+A growing number of businesses are integrating AI agents into their operations. In fact, McKinsey found that 40% of respondents at organizations with $1 billion in annual revenue are scaling AI agents, up from 27% a year earlier .
+
+→ [https://blog.hubspot.com/marketing/ai-agent-integrations](https://blog.hubspot.com/marketing/ai-agent-integrations)
+
+### Keywords vs. prompts: Why they measure different things
+_Mon, 07 Dec 2026 15:35:02 GMT_
+
+In a 2025 Gartner survey of 365 U.S. consumers, 71% of respondents who changed their research habits because of generative AI also changed how they phrased search queries. Some used more specific terms, while others asked questions or used conversational language.
+
+→ [https://blog.hubspot.com/marketing/keywords-vs-prompts](https://blog.hubspot.com/marketing/keywords-vs-prompts)
+
 ### CRM with email automation for movers, explained
 _Fri, 04 Dec 2026 13:30:02 GMT_
 
@@ -73,23 +87,30 @@ So, you did the SEO work. Your pages rank in Google. Your traffic report looks g
 
 → [https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search](https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search)
 
-### How to install and use Claude Skills right away [2026]
-_Thu, 03 Dec 2026 13:30:01 GMT_
-
-Ever had too much to do, and someone did exactly what you needed help with without being asked? That proactive experience is what Claude Skills can deliver.
-
-→ [https://blog.hubspot.com/marketing/use-claude-skills](https://blog.hubspot.com/marketing/use-claude-skills)
-
-### Conversational ads: What they are and how they work
-_Wed, 02 Dec 2026 13:55:02 GMT_
-
-Conversational ads are paid advertising experiences that invite people into a two-way conversation through messaging apps, guided questions, or AI-powered interactions. In September 2026, the CDP Institute reported that ChatGPT was testing ads connecting users with branded AI agents, reflecting the format’s continued evolution.
-
-→ [https://blog.hubspot.com/marketing/conversational-ads](https://blog.hubspot.com/marketing/conversational-ads)
-
 ---
 
 ## Digiday
+
+### Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027
+_Tue, 08 Dec 2026 05:01:00 +0000_
+
+Nearly a decade after industry measurement standards changed, two of of the industry's largest platforms are overhauling accounting practices, promising better ROAS and viewability.
+
+→ [https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Brands, publishers see ChatGPT’s Business Hub as a first-party data win shrouded in uncertainty
+_Tue, 08 Dec 2026 05:01:00 +0000_
+
+OpenAI’s Business Hub gives brands first-party ChatGPT visibility, but gaps in metrics, control and ROI keep many waiting.
+
+→ [https://digiday.com/podcasts/brands-publishers-see-chatgpts-business-hub-as-a-first-party-data-win-shrouded-in-uncertainty/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/podcasts/brands-publishers-see-chatgpts-business-hub-as-a-first-party-data-win-shrouded-in-uncertainty/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### WTF is ‘Meta Zero’?
+_Tue, 08 Dec 2026 05:01:00 +0000_
+
+Publishers may already be living in an era of “Meta Zero,” but dwindling referral traffic hasn’t loosened Meta’s grip on their businesses.
+
+→ [https://digiday.com/media/wtf-is-meta-zero/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/wtf-is-meta-zero/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ### Media Buying Briefing: Social and search are set to rise in 2027 even as global ad spending cools
 _Mon, 07 Dec 2026 05:01:00 +0000_
@@ -105,64 +126,43 @@ Ulta Beauty joins a growing number of retailers and brands with professional spo
 
 → [https://digiday.com/marketing/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### TikTok’s impressions and creator-led sales tell different stories
-_Mon, 07 Dec 2026 05:01:00 +0000_
-
-Creators and measurement companies are saying impressions are down, but creator sales are up. What odes this mean for the platform's future?
-
-→ [https://digiday.com/media/tiktoks-impressions-and-creator-led-sales-tell-different-stories/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/tiktoks-impressions-and-creator-led-sales-tell-different-stories/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### ‘Performance CTV is bullshit’: Overheard at the Digiday Programmatic Marketing Summit
-_Mon, 07 Dec 2026 05:01:00 +0000_
-
-Return on ad spend has been great for platforms like Google and Facebook, but it’s become a problem for programmatic marketers.
-
-→ [https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Velocity Media Group aims to consolidate small DOOH platforms and taps John Partilla as CEO
-_Mon, 07 Dec 2026 05:01:00 +0000_
-
-The new company plans to consolidate and scale several DOOH firms into one sellable option to make it easier for agencies and brands.
-
-→ [https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
 ---
 
 ## MarTech
 
-### MOps must move from context to coherence in 2027
-_Fri, 04 Dec 2026 14:57:13 +0000_
+### AI agents will make CX tougher in 2027
+_Tue, 08 Dec 2026 13:52:00 +0000_
 
-AI is pulling marketing's strategic and execution layers apart, exposing gaps that today's martech stack isn't equipped to close. The post MOps must move from context to coherence in 2027 appeared first on MarTech .
+As AI agents handle purchases and service requests on people's behalf, brands risk losing valuable insights into customer needs and motivations. The post AI agents will make CX tougher in 2027 appeared first on MarTech .
 
-→ [https://martech.org/mops-must-move-from-context-to-coherence-in-2027/](https://martech.org/mops-must-move-from-context-to-coherence-in-2027/)
+→ [https://martech.org/ai-agents-will-make-cx-tougher-in-2027/](https://martech.org/ai-agents-will-make-cx-tougher-in-2027/)
 
-### Agentic AI could bring programmatic back to its roots in 2027
-_Fri, 04 Dec 2026 13:41:00 +0000_
+### How to do real-time personalization right
+_Tue, 08 Dec 2026 13:34:00 +0000_
 
-Expect renewed interest in curated inventory, more direct relationships with publishers, and fewer barriers to entry for smaller advertisers. The post Agentic AI could bring programmatic back to its roots in 2027 appeared first on MarTech .
+AI can predict what customers want, but effective personalization requires responding when buyers correct assumptions or change direction. The post How to do real-time personalization right appeared first on MarTech .
 
-→ [https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/](https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/)
+→ [https://martech.org/how-to-do-real-time-personalization-right/](https://martech.org/how-to-do-real-time-personalization-right/)
 
-### AI can predict customer behavior, but can your organization act on it?
-_Fri, 04 Dec 2026 13:31:00 +0000_
+### Why acquisition-only marketing leaves revenue on the table
+_Tue, 08 Dec 2026 13:25:00 +0000_
 
-Predictive intelligence is only as valuable as your ability to act on it. For many businesses, that's where the real problem begins. The post AI can predict customer behavior, but can your organization act on it? appeared first on MarTech .
+Customer loyalty and employee advocacy are two overlooked B2B growth levers. Here's how to build both into your marketing strategy. The post Why acquisition-only marketing leaves revenue on the table appeared first on MarTech .
 
-→ [https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/](https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/)
+→ [https://martech.org/why-acquisition-only-marketing-leaves-revenue-on-the-table/](https://martech.org/why-acquisition-only-marketing-leaves-revenue-on-the-table/)
 
-### Consumers want the human touch from brands more than ever
-_Fri, 04 Dec 2026 13:13:00 +0000_
+### Why AI Overviews can surface your personal information, and how to stop it by Erase.com
+_Tue, 08 Dec 2026 12:00:00 +0000_
 
-In the age of AI, imperfection, physical touch, and in-store matter more than ever. And younger shoppers love the novelty of offers via snail mail. The post Consumers want the human touch from brands more than ever appeared first on MarTech .
+People-search pages crowd name searches for clients and executives. Here's how they rank, how removal works, and what to tell clients. The post Why AI Overviews can surface your personal information, and how to stop it appeared first on MarTech .
 
-→ [https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/](https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/)
+→ [https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/](https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/)
 
-### 3 opportunities to close the AI value gap in marketing
-_Thu, 03 Dec 2026 15:28:47 +0000_
+### How to audit your martech stack without breaking workflows
+_Mon, 07 Dec 2026 13:38:00 +0000_
 
-Takeaways from MAICON explore how marketers can turn AI experimentation into business results, develop new skills, and rethink the role of analytics. The post 3 opportunities to close the AI value gap in marketing appeared first on MarTech .
+Trimming redundant marketing tools requires mapping data flows and user adoption before canceling contracts to protect active campaigns. The post How to audit your martech stack without breaking workflows appeared first on MarTech .
 
-→ [https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/](https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/)
+→ [https://martech.org/how-to-audit-your-martech-stack-without-breaking-workflows/](https://martech.org/how-to-audit-your-martech-stack-without-breaking-workflows/)
 
 ---
