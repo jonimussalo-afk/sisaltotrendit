@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-08 14:00 UTC_
+_Päivitetty: 2026-12-09 16:03 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,13 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### How to fix negative brand sentiment in AI: A playbook
+_Tue, 08 Dec 2026 14:55:01 GMT_
+
+AI answer engines now describe your brand to buyers before they ever visit your site, and that description can be outdated, inaccurate, or negative.
+
+→ [https://blog.hubspot.com/marketing/fix-negative-brand-sentiment-ai](https://blog.hubspot.com/marketing/fix-negative-brand-sentiment-ai)
+
 ### AI agent integrations: How to connect, sync, and monitor
 _Mon, 07 Dec 2026 16:00:02 GMT_
 
@@ -80,16 +87,37 @@ Google Analytics 4 (GA4) doesn’t show the organic search queries people type i
 
 → [https://blog.hubspot.com/marketing/find-keywords-google-analytics](https://blog.hubspot.com/marketing/find-keywords-google-analytics)
 
-### How to improve brand visibility in AI search: 8 data-backed content changes to try
-_Thu, 03 Dec 2026 13:30:02 GMT_
-
-So, you did the SEO work. Your pages rank in Google. Your traffic report looks good. Then a prospect turns to AI, and your brand is nowhere to be found. I’ve been there, and it feels like a big digital slap in the face.
-
-→ [https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search](https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search)
-
 ---
 
 ## Digiday
+
+### Future of TV Briefing: CTV ads need to stop being graded like Google & Meta
+_Wed, 09 Dec 2026 05:01:00 +0000_
+
+This week’s Future of TV Briefing looks at why platforms like Google and Meta have dogged performance marketers’ evaluations of CTV.
+
+→ [https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Butler/Till will put a fifth of its buying through agents next year, under supervision
+_Wed, 09 Dec 2026 05:01:00 +0000_
+
+Agents should handle about 10% of the employee-owned agency’s media buying by January and twice that by December.
+
+→ [https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers
+_Wed, 09 Dec 2026 05:01:00 +0000_
+
+The AI company wants marketers’ leftover Q4 budget and it’ll pay up to $300,000 in credits for it.
+
+→ [https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### What Disney’s Marvel movie deal with Kai Cenat could mean for creator streaming
+_Wed, 09 Dec 2026 05:01:00 +0000_
+
+Mega creator Kai Cenat will stream Marvel movies ahead of Avengers: Doomsday in deal that could change streaming, licensing, and more.
+
+→ [https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ### Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027
 _Tue, 08 Dec 2026 05:01:00 +0000_
@@ -98,71 +126,43 @@ Nearly a decade after industry measurement standards changed, two of of the indu
 
 → [https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Brands, publishers see ChatGPT’s Business Hub as a first-party data win shrouded in uncertainty
-_Tue, 08 Dec 2026 05:01:00 +0000_
-
-OpenAI’s Business Hub gives brands first-party ChatGPT visibility, but gaps in metrics, control and ROI keep many waiting.
-
-→ [https://digiday.com/podcasts/brands-publishers-see-chatgpts-business-hub-as-a-first-party-data-win-shrouded-in-uncertainty/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/podcasts/brands-publishers-see-chatgpts-business-hub-as-a-first-party-data-win-shrouded-in-uncertainty/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### WTF is ‘Meta Zero’?
-_Tue, 08 Dec 2026 05:01:00 +0000_
-
-Publishers may already be living in an era of “Meta Zero,” but dwindling referral traffic hasn’t loosened Meta’s grip on their businesses.
-
-→ [https://digiday.com/media/wtf-is-meta-zero/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/wtf-is-meta-zero/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Media Buying Briefing: Social and search are set to rise in 2027 even as global ad spending cools
-_Mon, 07 Dec 2026 05:01:00 +0000_
-
-Multiple forecasts suggest global investment in media to grow 7-8.5% next year, as historically high ad spend cools off.
-
-→ [https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner
-_Mon, 07 Dec 2026 05:01:00 +0000_
-
-Ulta Beauty joins a growing number of retailers and brands with professional sports partnerships.
-
-→ [https://digiday.com/marketing/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
 ---
 
 ## MarTech
 
-### AI agents will make CX tougher in 2027
-_Tue, 08 Dec 2026 13:52:00 +0000_
+### How AI is changing brand strategy
+_Wed, 09 Dec 2026 14:45:17 +0000_
 
-As AI agents handle purchases and service requests on people's behalf, brands risk losing valuable insights into customer needs and motivations. The post AI agents will make CX tougher in 2027 appeared first on MarTech .
+AI can do a lot to help your marketing team build your brand. But it can also set you adrift on a 'sea of sameness.' The post How AI is changing brand strategy appeared first on MarTech .
 
-→ [https://martech.org/ai-agents-will-make-cx-tougher-in-2027/](https://martech.org/ai-agents-will-make-cx-tougher-in-2027/)
+→ [https://martech.org/how-ai-is-changing-brand-strategy/](https://martech.org/how-ai-is-changing-brand-strategy/)
 
-### How to do real-time personalization right
-_Tue, 08 Dec 2026 13:34:00 +0000_
+### IAB releases framework for measuring gaming ad outcomes
+_Wed, 09 Dec 2026 14:32:00 +0000_
 
-AI can predict what customers want, but effective personalization requires responding when buyers correct assumptions or change direction. The post How to do real-time personalization right appeared first on MarTech .
+The framework helps advertisers choose gaming formats, distinguish engagement from business results, and determine what evidence justifies further investment. The post IAB releases framework for measuring gaming ad outcomes appeared first on MarTech .
 
-→ [https://martech.org/how-to-do-real-time-personalization-right/](https://martech.org/how-to-do-real-time-personalization-right/)
+→ [https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/](https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/)
 
-### Why acquisition-only marketing leaves revenue on the table
-_Tue, 08 Dec 2026 13:25:00 +0000_
+### How agentic AI enables self-healing websites
+_Wed, 09 Dec 2026 13:24:00 +0000_
 
-Customer loyalty and employee advocacy are two overlooked B2B growth levers. Here's how to build both into your marketing strategy. The post Why acquisition-only marketing leaves revenue on the table appeared first on MarTech .
+Turn website health from a periodic audit into a continuous process that protects discoverability, customer experience, and revenue. The post How agentic AI enables self-healing websites appeared first on MarTech .
 
-→ [https://martech.org/why-acquisition-only-marketing-leaves-revenue-on-the-table/](https://martech.org/why-acquisition-only-marketing-leaves-revenue-on-the-table/)
+→ [https://martech.org/how-agentic-ai-enables-self-healing-websites/](https://martech.org/how-agentic-ai-enables-self-healing-websites/)
 
-### Why AI Overviews can surface your personal information, and how to stop it by Erase.com
-_Tue, 08 Dec 2026 12:00:00 +0000_
+### Your AI time savings need an experiment of their own
+_Wed, 09 Dec 2026 13:16:00 +0000_
 
-People-search pages crowd name searches for clients and executives. Here's how they rank, how removal works, and what to tell clients. The post Why AI Overviews can surface your personal information, and how to stop it appeared first on MarTech .
+You have four extra hours on your marketing team's hands. Should you launch another campaign, fix a customer pain point, or do something else? The post Your AI time savings need an experiment of their own appeared first on MarTech .
 
-→ [https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/](https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/)
+→ [https://martech.org/your-ai-time-savings-need-an-experiment-of-their-own/](https://martech.org/your-ai-time-savings-need-an-experiment-of-their-own/)
 
-### How to audit your martech stack without breaking workflows
-_Mon, 07 Dec 2026 13:38:00 +0000_
+### AI search ad revenue to hit $22.9 billion in 2027
+_Tue, 08 Dec 2026 15:05:48 +0000_
 
-Trimming redundant marketing tools requires mapping data flows and user adoption before canceling contracts to protect active campaigns. The post How to audit your martech stack without breaking workflows appeared first on MarTech .
+Rapid growth, but questions about revenue classification, placement transparency, and advertiser returns complicate the forecast. The post AI search ad revenue to hit $22.9 billion in 2027 appeared first on MarTech .
 
-→ [https://martech.org/how-to-audit-your-martech-stack-without-breaking-workflows/](https://martech.org/how-to-audit-your-martech-stack-without-breaking-workflows/)
+→ [https://martech.org/ai-search-ad-revenue-to-hit-22-9-billion-in-2027/](https://martech.org/ai-search-ad-revenue-to-hit-22-9-billion-in-2027/)
 
 ---
