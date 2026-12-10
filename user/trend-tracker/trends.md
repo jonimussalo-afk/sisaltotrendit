@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-09 16:03 UTC_
+_Päivitetty: 2026-12-10 17:49 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,83 +52,104 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
-### How to fix negative brand sentiment in AI: A playbook
-_Tue, 08 Dec 2026 14:55:01 GMT_
+### Probabilistic vs. deterministic AI: Why AI answers change
+_Thu, 10 Dec 2026 13:30:02 GMT_
 
-AI answer engines now describe your brand to buyers before they ever visit your site, and that description can be outdated, inaccurate, or negative.
+A brand might appear in one ChatGPT recommendation and disappear from the next, even with the same prompt. For marketers tracking AI visibility, that inconsistency makes it difficult to tell whether a change reflects a sustained shift in brand presence or ordinary variation between AI-generated answers.
 
-→ [https://blog.hubspot.com/marketing/fix-negative-brand-sentiment-ai](https://blog.hubspot.com/marketing/fix-negative-brand-sentiment-ai)
+→ [https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai](https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai)
 
-### AI agent integrations: How to connect, sync, and monitor
-_Mon, 07 Dec 2026 16:00:02 GMT_
+### Lead generation challenges in the age of AI search
+_Wed, 09 Dec 2026 15:40:02 GMT_
 
-A growing number of businesses are integrating AI agents into their operations. In fact, McKinsey found that 40% of respondents at organizations with $1 billion in annual revenue are scaling AI agents, up from 27% a year earlier .
+Generating leads is the second-biggest challenge marketers face, according to HubSpot’s 2026 State of Marketing . Lead generation challenges like falling traffic and fewer leads aren’t always symptoms of a bad marketing strategy. More likely, they’re symptoms of changing buying habits — and a marketing strategy that doesn’t reflect those changed…
 
-→ [https://blog.hubspot.com/marketing/ai-agent-integrations](https://blog.hubspot.com/marketing/ai-agent-integrations)
+→ [https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search](https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search)
 
-### Keywords vs. prompts: Why they measure different things
-_Mon, 07 Dec 2026 15:35:02 GMT_
+### ChatGPT Ads explained: Targeting, budgeting, and creative
+_Wed, 09 Dec 2026 15:35:02 GMT_
 
-In a 2025 Gartner survey of 365 U.S. consumers, 71% of respondents who changed their research habits because of generative AI also changed how they phrased search queries. Some used more specific terms, while others asked questions or used conversational language.
+ChatGPT ads are sponsored placements that appear separately from ChatGPT’s responses, allowing advertisers to reach people as they research problems, compare options, and consider purchases. Unlike traditional search advertising, ChatGPT advertising can use the context of an ongoing conversation to identify relevant products and services.
 
-→ [https://blog.hubspot.com/marketing/keywords-vs-prompts](https://blog.hubspot.com/marketing/keywords-vs-prompts)
+→ [https://blog.hubspot.com/marketing/manage-chatgpt-ads](https://blog.hubspot.com/marketing/manage-chatgpt-ads)
 
-### CRM with email automation for movers, explained
-_Fri, 04 Dec 2026 13:30:02 GMT_
+### What is an AI workflow builder, and how do you use one?
+_Wed, 09 Dec 2026 15:10:01 GMT_
 
-A CRM with email automation for a moving company records quote requests, tracks potential jobs, and sends emails when a contact or deal meets predefined conditions. It can acknowledge inquiries, follow up after estimates, remind booked customers how to prepare, and request reviews after moves are completed.
+Despite the widespread adoption of AI, many businesses still struggle to turn individual use cases into repeatable processes that can scale across day-to-day operations. McKinsey’s 2026 State of AI survey found that, while 40% of respondents from large organizations said their companies are scaling the use of AI agents, 22% of smaller…
 
-→ [https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company](https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company)
+→ [https://blog.hubspot.com/marketing/ai-workflow-builder](https://blog.hubspot.com/marketing/ai-workflow-builder)
 
-### How to find keywords in Google Analytics 4 (GA4 guide)
-_Fri, 04 Dec 2026 13:30:01 GMT_
+### How to repurpose existing content for AEO
+_Wed, 09 Dec 2026 14:55:02 GMT_
 
-Google Analytics 4 (GA4) doesn’t show the organic search queries people type into Google on its own. To find those keywords in Google Analytics, connect a verified Google Search Console property to a GA4 web data stream, then publish the Search Console report collection in GA4.
+Here’s how to repurpose existing content for AEO: map the prompts your buyers ask AI tools, run a content gap analysis against those prompts, build citations into your best pages, and set a refresh cadence.
 
-→ [https://blog.hubspot.com/marketing/find-keywords-google-analytics](https://blog.hubspot.com/marketing/find-keywords-google-analytics)
+→ [https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo](https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo)
 
 ---
 
 ## Digiday
 
-### Future of TV Briefing: CTV ads need to stop being graded like Google & Meta
-_Wed, 09 Dec 2026 05:01:00 +0000_
+### AI is not a strategy, but making good choices can be
+_Thu, 10 Dec 2026 17:12:31 +0000_
 
-This week’s Future of TV Briefing looks at why platforms like Google and Meta have dogged performance marketers’ evaluations of CTV.
+AI is a powerful tool for execution. What it can’t do is decide who a brand is for or what the brand stands for. Partner insights from The Trade Desk.
 
-→ [https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/sponsored/ai-strategy-2027-planning/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/ai-strategy-2027-planning/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Butler/Till will put a fifth of its buying through agents next year, under supervision
-_Wed, 09 Dec 2026 05:01:00 +0000_
+### Why more creative isn’t the same as smarter creative
+_Thu, 10 Dec 2026 17:00:31 +0000_
 
-Agents should handle about 10% of the employee-owned agency’s media buying by January and twice that by December.
+AI's real value in advertising goes beyond making more ads. Partner insights from PadSquad.
 
-→ [https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/sponsored/ai-creative-testing-evolution/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/ai-creative-testing-evolution/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers
-_Wed, 09 Dec 2026 05:01:00 +0000_
+### Agentic AI is the new ad agency, bringing opportunities and risks
+_Thu, 10 Dec 2026 15:56:53 +0000_
 
-The AI company wants marketers’ leftover Q4 budget and it’ll pay up to $300,000 in credits for it.
+Agentic AI is reshaping ad agencies, from media buying and campaign optimization to creative production and ad verification. Partner insights from Blockboard.
 
-→ [https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### What Disney’s Marvel movie deal with Kai Cenat could mean for creator streaming
-_Wed, 09 Dec 2026 05:01:00 +0000_
+### Confessions: AI drove my SEO agency out of business, now I’m a pharmacist
+_Thu, 10 Dec 2026 05:01:00 +0000_
 
-Mega creator Kai Cenat will stream Marvel movies ahead of Avengers: Doomsday in deal that could change streaming, licensing, and more.
+The SEO sector has been upended by zero-click search. In this candid interview, one ex-agency owner tells how it capsized their business.
 
-→ [https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027
-_Tue, 08 Dec 2026 05:01:00 +0000_
+### Reuters is building a market for its journalism in enterprise AI
+_Thu, 10 Dec 2026 05:01:00 +0000_
 
-Nearly a decade after industry measurement standards changed, two of of the industry's largest platforms are overhauling accounting practices, promising better ROAS and viewability.
+Reuters wants businesses’ AI agents to become a new kind of customer for its journalism, and is exploring how to verify their activity and secure fair compensation.
 
-→ [https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
 ## MarTech
+
+### The latest AI-powered martech news and releases
+_Thu, 10 Dec 2026 15:24:57 +0000_
+
+AI is increasing tech workers' workload and stress, and is more of a hassle than doing the job themselves, according to two new surveys. The post The latest AI-powered martech news and releases appeared first on MarTech .
+
+→ [https://martech.org/the-latest-ai-powered-martech-news-and-releases/](https://martech.org/the-latest-ai-powered-martech-news-and-releases/)
+
+### How to bring discipline to vibe coding
+_Thu, 10 Dec 2026 13:47:00 +0000_
+
+These eight phases of the software development lifecycle bring structure to vibe coding, clarify team responsibilities, and reduce risk. The post How to bring discipline to vibe coding appeared first on MarTech .
+
+→ [https://martech.org/how-to-bring-discipline-to-vibe-coding/](https://martech.org/how-to-bring-discipline-to-vibe-coding/)
+
+### The ad industry is selling incrementality short
+_Thu, 10 Dec 2026 13:16:00 +0000_
+
+Better measurement can still lead to bad marketing decisions. Here’s how a narrow focus on incremental sales can undermine long-term growth. The post The ad industry is selling incrementality short appeared first on MarTech .
+
+→ [https://martech.org/the-ad-industry-is-selling-incrementality-short/](https://martech.org/the-ad-industry-is-selling-incrementality-short/)
 
 ### How AI is changing brand strategy
 _Wed, 09 Dec 2026 14:45:17 +0000_
@@ -143,26 +164,5 @@ _Wed, 09 Dec 2026 14:32:00 +0000_
 The framework helps advertisers choose gaming formats, distinguish engagement from business results, and determine what evidence justifies further investment. The post IAB releases framework for measuring gaming ad outcomes appeared first on MarTech .
 
 → [https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/](https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/)
-
-### How agentic AI enables self-healing websites
-_Wed, 09 Dec 2026 13:24:00 +0000_
-
-Turn website health from a periodic audit into a continuous process that protects discoverability, customer experience, and revenue. The post How agentic AI enables self-healing websites appeared first on MarTech .
-
-→ [https://martech.org/how-agentic-ai-enables-self-healing-websites/](https://martech.org/how-agentic-ai-enables-self-healing-websites/)
-
-### Your AI time savings need an experiment of their own
-_Wed, 09 Dec 2026 13:16:00 +0000_
-
-You have four extra hours on your marketing team's hands. Should you launch another campaign, fix a customer pain point, or do something else? The post Your AI time savings need an experiment of their own appeared first on MarTech .
-
-→ [https://martech.org/your-ai-time-savings-need-an-experiment-of-their-own/](https://martech.org/your-ai-time-savings-need-an-experiment-of-their-own/)
-
-### AI search ad revenue to hit $22.9 billion in 2027
-_Tue, 08 Dec 2026 15:05:48 +0000_
-
-Rapid growth, but questions about revenue classification, placement transparency, and advertiser returns complicate the forecast. The post AI search ad revenue to hit $22.9 billion in 2027 appeared first on MarTech .
-
-→ [https://martech.org/ai-search-ad-revenue-to-hit-22-9-billion-in-2027/](https://martech.org/ai-search-ad-revenue-to-hit-22-9-billion-in-2027/)
 
 ---
