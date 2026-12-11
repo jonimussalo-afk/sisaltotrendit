@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-10 17:49 UTC_
+_Päivitetty: 2026-12-11 19:07 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,20 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### What is query fan-out? A marketer's guide to how AI search picks sources
+_Fri, 11 Dec 2026 13:30:02 GMT_
+
+Ask an AI tool to help you pick a standing desk, and it “thinks” and then delivers a list of options in what seems like a blink of an eye. But in reality, a lot is going on behind the scenes. Before it answers, AI tools quietly run a handful of searches of their own: prices, ergonomic reviews, brand comparisons. This hidden workflow is called…
+
+→ [https://blog.hubspot.com/marketing/query-fan-out](https://blog.hubspot.com/marketing/query-fan-out)
+
+### SMS marketing strategy: From consent to conversion [2026]
+_Fri, 11 Dec 2026 13:30:01 GMT_
+
+Texts get read fast, which makes them easy to get wrong. A solid SMS marketing strategy starts with permission and ends with proof that the messages paid off. This guide walks through each step, from consent to conversion, and shows where HubSpot Marketing Hub SMS fits along the way.
+
+→ [https://blog.hubspot.com/marketing/sms-marketing-strategy](https://blog.hubspot.com/marketing/sms-marketing-strategy)
+
 ### Probabilistic vs. deterministic AI: Why AI answers change
 _Thu, 10 Dec 2026 13:30:02 GMT_
 
@@ -73,23 +87,37 @@ ChatGPT ads are sponsored placements that appear separately from ChatGPT’s res
 
 → [https://blog.hubspot.com/marketing/manage-chatgpt-ads](https://blog.hubspot.com/marketing/manage-chatgpt-ads)
 
-### What is an AI workflow builder, and how do you use one?
-_Wed, 09 Dec 2026 15:10:01 GMT_
-
-Despite the widespread adoption of AI, many businesses still struggle to turn individual use cases into repeatable processes that can scale across day-to-day operations. McKinsey’s 2026 State of AI survey found that, while 40% of respondents from large organizations said their companies are scaling the use of AI agents, 22% of smaller…
-
-→ [https://blog.hubspot.com/marketing/ai-workflow-builder](https://blog.hubspot.com/marketing/ai-workflow-builder)
-
-### How to repurpose existing content for AEO
-_Wed, 09 Dec 2026 14:55:02 GMT_
-
-Here’s how to repurpose existing content for AEO: map the prompts your buyers ask AI tools, run a content gap analysis against those prompts, build citations into your best pages, and set a refresh cadence.
-
-→ [https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo](https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo)
-
 ---
 
 ## Digiday
+
+### ‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one
+_Fri, 11 Dec 2026 05:01:00 +0000_
+
+Why WPP is pointing its buying agent at the IP not the auction.
+
+→ [https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Are agencies retaking control of programmatic just to hand it to AI agents?
+_Fri, 11 Dec 2026 05:01:00 +0000_
+
+At the same time as brands and agencies are working to retake the reins of the programmatic marketplace from ad tech intermediaries, they are handing over work to AI agents.
+
+→ [https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### The rise of AI scam marketing
+_Fri, 11 Dec 2026 05:01:00 +0000_
+
+Visa blocked 75% more payment-related scams by dollar value this Black Friday, compared to last year, according to the company’s report.
+
+→ [https://digiday.com/marketing/the-rise-of-ai-scam-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/the-rise-of-ai-scam-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Future of Marketing Briefing: Throwing the IRL party is the easy part for brands now
+_Fri, 11 Dec 2026 05:01:00 +0000_
+
+The hard part of IRL marketing starts once the party ends
+
+→ [https://digiday.com/marketing/future-of-marketing-briefing-throwing-the-irl-party-is-the-easy-part-for-brands-now/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/future-of-marketing-briefing-throwing-the-irl-party-is-the-easy-part-for-brands-now/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ### AI is not a strategy, but making good choices can be
 _Thu, 10 Dec 2026 17:12:31 +0000_
@@ -98,37 +126,30 @@ AI is a powerful tool for execution. What it can’t do is decide who a brand is
 
 → [https://digiday.com/sponsored/ai-strategy-2027-planning/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/ai-strategy-2027-planning/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Why more creative isn’t the same as smarter creative
-_Thu, 10 Dec 2026 17:00:31 +0000_
-
-AI's real value in advertising goes beyond making more ads. Partner insights from PadSquad.
-
-→ [https://digiday.com/sponsored/ai-creative-testing-evolution/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/ai-creative-testing-evolution/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Agentic AI is the new ad agency, bringing opportunities and risks
-_Thu, 10 Dec 2026 15:56:53 +0000_
-
-Agentic AI is reshaping ad agencies, from media buying and campaign optimization to creative production and ad verification. Partner insights from Blockboard.
-
-→ [https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Confessions: AI drove my SEO agency out of business, now I’m a pharmacist
-_Thu, 10 Dec 2026 05:01:00 +0000_
-
-The SEO sector has been upended by zero-click search. In this candid interview, one ex-agency owner tells how it capsized their business.
-
-→ [https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Reuters is building a market for its journalism in enterprise AI
-_Thu, 10 Dec 2026 05:01:00 +0000_
-
-Reuters wants businesses’ AI agents to become a new kind of customer for its journalism, and is exploring how to verify their activity and secure fair compensation.
-
-→ [https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
 ---
 
 ## MarTech
+
+### Your job descriptions are an untapped marketing channel
+_Fri, 11 Dec 2026 13:59:00 +0000_
+
+Align marketing and HR to strengthen your brand and reach prospective employees and customers. The post Your job descriptions are an untapped marketing channel appeared first on MarTech .
+
+→ [https://martech.org/your-job-descriptions-are-an-untapped-marketing-channel/](https://martech.org/your-job-descriptions-are-an-untapped-marketing-channel/)
+
+### Marketers are cutting other investments to pay for AI
+_Fri, 11 Dec 2026 13:30:00 +0000_
+
+60% of marketers plan to shift existing budgets to fund AI in 2027, but many lack the financial measures to determine whether that will pay off. The post Marketers are cutting other investments to pay for AI appeared first on MarTech .
+
+→ [https://martech.org/marketers-are-cutting-other-investments-to-pay-for-ai/](https://martech.org/marketers-are-cutting-other-investments-to-pay-for-ai/)
+
+### Where your marketing team’s AI time savings go
+_Fri, 11 Dec 2026 13:24:00 +0000_
+
+AI frees up hours for marketing teams. Without a clear plan for that time, productivity gains may never reach the bottom line. The post Where your marketing team&#8217;s AI time savings go appeared first on MarTech .
+
+→ [https://martech.org/where-your-marketing-teams-ai-time-savings-go/](https://martech.org/where-your-marketing-teams-ai-time-savings-go/)
 
 ### The latest AI-powered martech news and releases
 _Thu, 10 Dec 2026 15:24:57 +0000_
@@ -143,26 +164,5 @@ _Thu, 10 Dec 2026 13:47:00 +0000_
 These eight phases of the software development lifecycle bring structure to vibe coding, clarify team responsibilities, and reduce risk. The post How to bring discipline to vibe coding appeared first on MarTech .
 
 → [https://martech.org/how-to-bring-discipline-to-vibe-coding/](https://martech.org/how-to-bring-discipline-to-vibe-coding/)
-
-### The ad industry is selling incrementality short
-_Thu, 10 Dec 2026 13:16:00 +0000_
-
-Better measurement can still lead to bad marketing decisions. Here’s how a narrow focus on incremental sales can undermine long-term growth. The post The ad industry is selling incrementality short appeared first on MarTech .
-
-→ [https://martech.org/the-ad-industry-is-selling-incrementality-short/](https://martech.org/the-ad-industry-is-selling-incrementality-short/)
-
-### How AI is changing brand strategy
-_Wed, 09 Dec 2026 14:45:17 +0000_
-
-AI can do a lot to help your marketing team build your brand. But it can also set you adrift on a 'sea of sameness.' The post How AI is changing brand strategy appeared first on MarTech .
-
-→ [https://martech.org/how-ai-is-changing-brand-strategy/](https://martech.org/how-ai-is-changing-brand-strategy/)
-
-### IAB releases framework for measuring gaming ad outcomes
-_Wed, 09 Dec 2026 14:32:00 +0000_
-
-The framework helps advertisers choose gaming formats, distinguish engagement from business results, and determine what evidence justifies further investment. The post IAB releases framework for measuring gaming ad outcomes appeared first on MarTech .
-
-→ [https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/](https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/)
 
 ---
