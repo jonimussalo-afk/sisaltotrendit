@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-14 18:42 UTC_
+_Päivitetty: 2026-12-15 22:45 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,27 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### Why AEO requires a holistic marketing approach
+_Tue, 15 Dec 2026 15:15:02 GMT_
+
+A content team can publish the most helpful, well-optimized article about a product, but that doesn’t mean the brand will appear when someone asks ChatGPT or another answer engine for a recommendation. And that’s exactly why AEO requires a holistic marketing approach.
+
+→ [https://blog.hubspot.com/marketing/who-owns-aeo](https://blog.hubspot.com/marketing/who-owns-aeo)
+
+### LLM citation volatility: What it tells marketers
+_Tue, 15 Dec 2026 15:05:02 GMT_
+
+LLM citation volatility occurs when answer engines cite different sources for the same question, even when the answer remains largely unchanged. For marketers tracking their brand’s visibility in answer engines, this raises an important question: Does losing a citation mean visibility is declining, or is it simply normal variation in how answer…
+
+→ [https://blog.hubspot.com/marketing/llm-citation-volatility](https://blog.hubspot.com/marketing/llm-citation-volatility)
+
+### SMS marketing software compared: 9 tools for 2027
+_Tue, 15 Dec 2026 15:00:05 GMT_
+
+SMS (short message service) marketing has been around since the early 2000s, and the tools available have grown considerably since. The right SMS marketing software depends on audience, channel mix, and the customer data available to personalize messages.
+
+→ [https://blog.hubspot.com/marketing/sms-marketing-software](https://blog.hubspot.com/marketing/sms-marketing-software)
+
 ### Grounding AI: What it is and why marketers should care
 _Mon, 14 Dec 2026 15:50:02 GMT_
 
@@ -66,69 +87,69 @@ Leaders want to know what marketing contributes to pipeline and revenue, but muc
 
 → [https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance](https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance)
 
-### How to measure ChatGPT ads before you scale budget
-_Mon, 14 Dec 2026 15:30:02 GMT_
-
-ChatGPT ads measurement connects impressions, clicks, conversions, and business outcomes to help marketers determine whether campaigns justify additional spending. A reliable strategy combines OpenAI Ads Manager data with website activity and CRM records to evaluate what happens after someone interacts with an ad.
-
-→ [https://blog.hubspot.com/marketing/chatgpt-ads-measurement](https://blog.hubspot.com/marketing/chatgpt-ads-measurement)
-
-### What is query fan-out? A marketer's guide to how AI search picks sources
-_Fri, 11 Dec 2026 13:30:02 GMT_
-
-Ask an AI tool to help you pick a standing desk, and it “thinks” and then delivers a list of options in what seems like a blink of an eye. But in reality, a lot is going on behind the scenes. Before it answers, AI tools quietly run a handful of searches of their own: prices, ergonomic reviews, brand comparisons. This hidden workflow is called…
-
-→ [https://blog.hubspot.com/marketing/query-fan-out](https://blog.hubspot.com/marketing/query-fan-out)
-
-### SMS marketing strategy: From consent to conversion [2026]
-_Fri, 11 Dec 2026 13:30:01 GMT_
-
-Texts get read fast, which makes them easy to get wrong. A solid SMS marketing strategy starts with permission and ends with proof that the messages paid off. This guide walks through each step, from consent to conversion, and shows where HubSpot Marketing Hub SMS fits along the way.
-
-→ [https://blog.hubspot.com/marketing/sms-marketing-strategy](https://blog.hubspot.com/marketing/sms-marketing-strategy)
-
 ---
 
 ## Digiday
 
-### The case for independent buying as more ad platforms control media and measurement
-_Mon, 14 Dec 2026 18:22:41 +0000_
+### How health and wellness brands get ahead with TV during Q5
+_Tue, 15 Dec 2026 21:38:36 +0000_
 
-Luca Filardo, Chief Revenue Officer, Adlook A platform cannot referee a game it is also playing in. The September 2026 ruling in Google&#8217;s ad tech antitrust case brought that into focus, with measures ordered to curb preferential treatment within Google&#8217;s advertising technology and improve interoperability with competitors. For…
+Partner insights from Tatari Americans head into January with hopes of experiencing love, acquiring money or even seeing a favorite sports team finally have a championship season in the new year. But health goals still top the 2027 New Year’s resolution lists for most U.S. consumers.&#160; A new study from MRI-Simmons found that 80% of [&#8230;]
 
-→ [https://digiday.com/sponsored/the-case-for-independent-buying-as-more-ad-platforms-control-media-and-measurement/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/the-case-for-independent-buying-as-more-ad-platforms-control-media-and-measurement/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### AI is giving in-house marketing teams a bigger role – and agency fees are paying the price
-_Mon, 14 Dec 2026 05:01:00 +0000_
+### Cisco, Canva and Copyleaks are among this year’s Digiday AI Awards winners
+_Tue, 15 Dec 2026 18:01:18 +0000_
 
-Lower AI costs are letting CMOs unwind pricey agency retainers—and redirect those budgets toward media buys and specialized in-house hires.
+The 2026 Digiday AI Awards winners reflect an industry working to make artificial intelligence more accessible, useful and accountable. From tools that put advanced creative capabilities in more hands to systems that help organizations verify the authenticity of digital content, this year’s honorees demonstrate how AI is moving beyond…
 
-→ [https://digiday.com/marketing/ai-is-giving-in-house-marketing-teams-a-bigger-role-and-agency-fees-are-paying-the-price/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/ai-is-giving-in-house-marketing-teams-a-bigger-role-and-agency-fees-are-paying-the-price/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/announcement/awards/cisco-canva-and-copyleaks-are-among-this-years-digiday-ai-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/announcement/awards/cisco-canva-and-copyleaks-are-among-this-years-digiday-ai-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Agencies race to stay ahead of demand for AI visibility creator marketing fixes
-_Mon, 14 Dec 2026 05:01:00 +0000_
+### Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control
+_Tue, 15 Dec 2026 05:01:00 +0000_
 
-As AI visibility sourcing continues to morph, companies like Publicis are building departments designed to influence AI chatbots and agents through influencer marketing.
+New research from Jounce Media exposes the delta between buyers’ programmatic preferences and reality, as agencies reassess their reliance on third parties, prepare for agentic buying.
 
-→ [https://digiday.com/marketing/agencies-race-to-stay-ahead-of-demand-for-ai-visibility-creator-marketing-fixes/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/agencies-race-to-stay-ahead-of-demand-for-ai-visibility-creator-marketing-fixes/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Search shrinkflation is setting in, and Google is still the one cashing in
-_Mon, 14 Dec 2026 05:01:00 +0000_
+### Dow Jones tests ChatGPT ads to reach new audiences
+_Tue, 15 Dec 2026 05:01:00 +0000_
 
-Search costs more and delivers less. Advertisers still aren’t leaving Google.
+Dow Jones is testing paid ads on ChatGPT as publishers turn to paid audience acquisition to offset declining search traffic.
 
-→ [https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Madison & Wall cuts a partnership with Comvergence, puts media data on steroids
-_Mon, 14 Dec 2026 05:01:00 +0000_
+### People Inc. is turning its publisher authority into an AI visibility business
+_Tue, 15 Dec 2026 05:01:00 +0000_
 
-Madison &#38; Wall and Comvergence data will deliver what Brian Wieser argued is the most substantive advertiser-level media-specific ad spend info available.
+The offering, called Imprint, has been in development since spring. People Inc. has tested it with more than a dozen clients and plans to pitch it more heavily at CES in January.
 
-→ [https://digiday.com/media/madison-wall-cuts-a-partnership-with-comvergence-puts-media-data-on-steroids/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/madison-wall-cuts-a-partnership-with-comvergence-puts-media-data-on-steroids/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
 ## MarTech
+
+### Where AI fits in social media (and where humans must lead)
+_Tue, 15 Dec 2026 13:51:00 +0000_
+
+Discover a practical front-end, back-end workflow for building standout social campaigns faster. The post Where AI fits in social media (and where humans must lead) appeared first on MarTech .
+
+→ [https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/](https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/)
+
+### Creatio brings agents into the field
+_Tue, 15 Dec 2026 13:23:00 +0000_
+
+New release brings AI Twins to Zoom, Outlook, and even CarPlay. Here's how MOps can set guardrails before agents touch live data. The post Creatio brings agents into the field appeared first on MarTech .
+
+→ [https://martech.org/creatio-brings-agents-into-the-field/](https://martech.org/creatio-brings-agents-into-the-field/)
+
+### Proving AI’s marketing impact when referral data disappears
+_Tue, 15 Dec 2026 13:18:00 +0000_
+
+Single metrics aren't proof of AI attribution. Discover how to combine customer surveys, branded search spikes, and visibility tracking. The post Proving AI’s marketing impact when referral data disappears appeared first on MarTech .
+
+→ [https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/](https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/)
 
 ### How much ad budget should move to AI shopping in 2027?
 _Mon, 14 Dec 2026 15:35:56 +0000_
@@ -143,26 +164,5 @@ _Mon, 14 Dec 2026 13:56:00 +0000_
 Your guide to LinkedIn's tools, strategies and best practices. Updated with info on the new Creator Discovery feature. The post Marketing on LinkedIn: What you need to know appeared first on MarTech .
 
 → [https://martech.org/linkedin-the-marketers-guide/](https://martech.org/linkedin-the-marketers-guide/)
-
-### How to protect your data layer from martech vendor lock-in
-_Mon, 14 Dec 2026 13:41:00 +0000_
-
-Consolidation among customer data platforms and marketing clouds makes decoupled architectures and strict exit clauses essential for marketing ops. The post How to protect your data layer from martech vendor lock-in appeared first on MarTech .
-
-→ [https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/](https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/)
-
-### How cohort analysis can settle the churn debate
-_Mon, 14 Dec 2026 13:03:00 +0000_
-
-Your monthly churn rate can rise or fall even when customer behavior hasn't changed. Here's how to uncover what's really happening. The post How cohort analysis can settle the churn debate appeared first on MarTech .
-
-→ [https://martech.org/how-cohort-analysis-can-settle-the-churn-debate/](https://martech.org/how-cohort-analysis-can-settle-the-churn-debate/)
-
-### 2027 Marketing Predictions: Why Cheap Content Can Get Expensive by Optimove
-_Mon, 14 Dec 2026 12:00:00 +0000_
-
-AI made marketing cheap to produce. In 2027, the hard part is deciding what not to send. The post 2027 Marketing Predictions: Why Cheap Content Can Get Expensive appeared first on MarTech .
-
-→ [https://martech.org/2027-marketing-predictions-why-cheap-content-can-get-expensive/](https://martech.org/2027-marketing-predictions-why-cheap-content-can-get-expensive/)
 
 ---
