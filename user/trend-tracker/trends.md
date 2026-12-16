@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-15 22:45 UTC_
+_Päivitetty: 2026-12-16 14:00 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -91,6 +91,34 @@ Leaders want to know what marketing contributes to pipeline and revenue, but muc
 
 ## Digiday
 
+### Future of TV Briefing: Q&A with WPP Production’s Richard Glasson on how much AI is really taking out of production costs
+_Wed, 16 Dec 2026 06:12:00 +0000_
+
+This week’s Future of TV Briefing features an interview with WPP Production global CEO Richard Glasson about how much money and time the use of generative AI actually saves on campaign productions.
+
+→ [https://digiday.com/future-of-tv/future-of-tv-briefing-qa-with-wpp-productions-richard-glasson-on-how-much-ai-is-really-taking-out-of-production-costs/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/future-of-tv/future-of-tv-briefing-qa-with-wpp-productions-richard-glasson-on-how-much-ai-is-really-taking-out-of-production-costs/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Marketers seeking distinctive ads mull limits of creator-led production
+_Wed, 16 Dec 2026 05:01:00 +0000_
+
+Brands are paying more for creators to produce their ads, but can they balance the hands-off approach recommended for influencers with the need for consistent, distinctive branding in creative?
+
+→ [https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Why Dentsu’s iProspect sees PMPs taking 70% of programmatic spend for some clients
+_Wed, 16 Dec 2026 05:01:00 +0000_
+
+Sell-side decisioning is starting to speed things up and Dentsu’s iProspect plans to go a lot further on it next year,
+
+→ [https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### The retail winners and losers of the U.S. housing market crisis
+_Wed, 16 Dec 2026 05:01:00 +0000_
+
+The National Association of Retailers reported that November sales of previously owned homes fell 6.2% month over month.
+
+→ [https://digiday.com/marketing/the-retail-winners-and-losers-of-the-us-housing-market-crisis/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/the-retail-winners-and-losers-of-the-us-housing-market-crisis/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
 ### How health and wellness brands get ahead with TV during Q5
 _Tue, 15 Dec 2026 21:38:36 +0000_
 
@@ -98,37 +126,30 @@ Partner insights from Tatari Americans head into January with hopes of experienc
 
 → [https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Cisco, Canva and Copyleaks are among this year’s Digiday AI Awards winners
-_Tue, 15 Dec 2026 18:01:18 +0000_
-
-The 2026 Digiday AI Awards winners reflect an industry working to make artificial intelligence more accessible, useful and accountable. From tools that put advanced creative capabilities in more hands to systems that help organizations verify the authenticity of digital content, this year’s honorees demonstrate how AI is moving beyond…
-
-→ [https://digiday.com/announcement/awards/cisco-canva-and-copyleaks-are-among-this-years-digiday-ai-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/announcement/awards/cisco-canva-and-copyleaks-are-among-this-years-digiday-ai-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control
-_Tue, 15 Dec 2026 05:01:00 +0000_
-
-New research from Jounce Media exposes the delta between buyers’ programmatic preferences and reality, as agencies reassess their reliance on third parties, prepare for agentic buying.
-
-→ [https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Dow Jones tests ChatGPT ads to reach new audiences
-_Tue, 15 Dec 2026 05:01:00 +0000_
-
-Dow Jones is testing paid ads on ChatGPT as publishers turn to paid audience acquisition to offset declining search traffic.
-
-→ [https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### People Inc. is turning its publisher authority into an AI visibility business
-_Tue, 15 Dec 2026 05:01:00 +0000_
-
-The offering, called Imprint, has been in development since spring. People Inc. has tested it with more than a dozen clients and plans to pitch it more heavily at CES in January.
-
-→ [https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
 ---
 
 ## MarTech
+
+### Which customer engagement decisions need to be in real time?
+_Wed, 16 Dec 2026 13:55:00 +0000_
+
+Just because AI lets you respond instantly doesn't mean you should. Learn how to fix data foundations, read buying signals, and time outreach. The post Which customer engagement decisions need to be in real time? appeared first on MarTech .
+
+→ [https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time/](https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time/)
+
+### Closing the AI judgment gap in early-career marketing talent
+_Wed, 16 Dec 2026 13:33:00 +0000_
+
+AI lets new marketers produce polished work they can't yet evaluate or defend. Learn how to use code-review workflows to build real judgment. The post Closing the AI judgment gap in early-career marketing talent appeared first on MarTech .
+
+→ [https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/](https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/)
+
+### Personalization vs. relevance: What marketers get wrong
+_Wed, 16 Dec 2026 12:41:50 +0000_
+
+Personalization isn't enough anymore, it's time to think about relevance. We sit down with Alexi Hatch, CMO at Acoustic, to discuss the distinction. The post Personalization vs. relevance: What marketers get wrong appeared first on MarTech .
+
+→ [https://martech.org/personalization-vs-relevance-what-marketers-get-wrong/](https://martech.org/personalization-vs-relevance-what-marketers-get-wrong/)
 
 ### Where AI fits in social media (and where humans must lead)
 _Tue, 15 Dec 2026 13:51:00 +0000_
@@ -143,26 +164,5 @@ _Tue, 15 Dec 2026 13:23:00 +0000_
 New release brings AI Twins to Zoom, Outlook, and even CarPlay. Here's how MOps can set guardrails before agents touch live data. The post Creatio brings agents into the field appeared first on MarTech .
 
 → [https://martech.org/creatio-brings-agents-into-the-field/](https://martech.org/creatio-brings-agents-into-the-field/)
-
-### Proving AI’s marketing impact when referral data disappears
-_Tue, 15 Dec 2026 13:18:00 +0000_
-
-Single metrics aren't proof of AI attribution. Discover how to combine customer surveys, branded search spikes, and visibility tracking. The post Proving AI’s marketing impact when referral data disappears appeared first on MarTech .
-
-→ [https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/](https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/)
-
-### How much ad budget should move to AI shopping in 2027?
-_Mon, 14 Dec 2026 15:35:56 +0000_
-
-Don’t shift retail media dollars to AI on hype alone. Use this framework to separate confirmed sales from inferred lift and price a test that proves value. The post How much ad budget should move to AI shopping in 2027? appeared first on MarTech .
-
-→ [https://martech.org/how-much-ad-budget-should-move-to-ai-shopping-in-2027/](https://martech.org/how-much-ad-budget-should-move-to-ai-shopping-in-2027/)
-
-### Marketing on LinkedIn: What you need to know
-_Mon, 14 Dec 2026 13:56:00 +0000_
-
-Your guide to LinkedIn's tools, strategies and best practices. Updated with info on the new Creator Discovery feature. The post Marketing on LinkedIn: What you need to know appeared first on MarTech .
-
-→ [https://martech.org/linkedin-the-marketers-guide/](https://martech.org/linkedin-the-marketers-guide/)
 
 ---
