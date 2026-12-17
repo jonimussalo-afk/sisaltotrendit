@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-16 14:00 UTC_
+_Päivitetty: 2026-12-17 09:22 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,27 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### Why your brand is invisible in AI-generated answers
+_Wed, 16 Dec 2026 15:15:02 GMT_
+
+A buyer asks ChatGPT to recommend the best tool in your category. The answer names three of your competitors. Your brand isn’t one of them, and most teams have no way to see that it happened.
+
+→ [https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers](https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers)
+
+### How to prioritize your AEO recommendations without guessing
+_Wed, 16 Dec 2026 15:10:02 GMT_
+
+Answer engine optimization (AEO) is relatively new, but we now have enough data to stop guessing about how to prioritize AEO recommendations. Three years into this emerging field, the mountain of experiments and data has grown to back up the advice.
+
+→ [https://blog.hubspot.com/marketing/prioritize-aeo-recommendations](https://blog.hubspot.com/marketing/prioritize-aeo-recommendations)
+
+### Custom AI agents: How to build, test, and deploy them
+_Wed, 16 Dec 2026 15:05:02 GMT_
+
+Agents are now a normal part of the modern marketing landscape: HubSpot’s State of AI in Marketing Report found that 86% of marketers say their departments use AI agents. In fact, 76% of those teams have seen agent use rise in the past six months.
+
+→ [https://blog.hubspot.com/marketing/custom-ai-agents](https://blog.hubspot.com/marketing/custom-ai-agents)
+
 ### Why AEO requires a holistic marketing approach
 _Tue, 15 Dec 2026 15:15:02 GMT_
 
@@ -66,30 +87,37 @@ LLM citation volatility occurs when answer engines cite different sources for th
 
 → [https://blog.hubspot.com/marketing/llm-citation-volatility](https://blog.hubspot.com/marketing/llm-citation-volatility)
 
-### SMS marketing software compared: 9 tools for 2027
-_Tue, 15 Dec 2026 15:00:05 GMT_
-
-SMS (short message service) marketing has been around since the early 2000s, and the tools available have grown considerably since. The right SMS marketing software depends on audience, channel mix, and the customer data available to personalize messages.
-
-→ [https://blog.hubspot.com/marketing/sms-marketing-software](https://blog.hubspot.com/marketing/sms-marketing-software)
-
-### Grounding AI: What it is and why marketers should care
-_Mon, 14 Dec 2026 15:50:02 GMT_
-
-Grounding AI connects a generative AI system to real, external information so that its answers are based on trusted, approved evidence.
-
-→ [https://blog.hubspot.com/marketing/grounding-ai](https://blog.hubspot.com/marketing/grounding-ai)
-
-### How to create advanced marketing performance reports in HubSpot
-_Mon, 14 Dec 2026 15:35:01 GMT_
-
-Leaders want to know what marketing contributes to pipeline and revenue, but much marketing reporting stops at clicks and opens. Marketers need advanced performance reporting to connect their work to deals, defend their budgets, and decide where to invest next.
-
-→ [https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance](https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance)
-
 ---
 
 ## Digiday
+
+### Why Cheerios is returning to the Super Bowl after 13 years away
+_Thu, 17 Dec 2026 05:01:00 +0000_
+
+Brands like General Mills' Cheerios are returning to the Super Bowl after a long hiatus—even as scrutiny grows around sports marketing spend.
+
+→ [https://digiday.com/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Dentsu is automating YouTube campaign set-up to lay the groundwork for agentic buying
+_Thu, 17 Dec 2026 05:01:00 +0000_
+
+The holdco's U.K. media agency worked with Google to mechanize video buys – the project is a precursor to total agentic control of campaign activation.
+
+→ [https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Media Briefing: Google Zero, AI licensing, consolidation – 2026 in review
+_Thu, 17 Dec 2026 05:01:00 +0000_
+
+How publishers adapted to Google Zero, AI licensing, shrinking traffic and changing advertising economics in 2026.
+
+→ [https://digiday.com/media/media-briefing-google-zero-ai-licensing-consolidation-2026-in-review/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/media-briefing-google-zero-ai-licensing-consolidation-2026-in-review/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation
+_Wed, 16 Dec 2026 14:28:59 +0000_
+
+The development brings speculation over rumors of a private equity takeover to an end.
+
+→ [https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ### Future of TV Briefing: Q&A with WPP Production’s Richard Glasson on how much AI is really taking out of production costs
 _Wed, 16 Dec 2026 06:12:00 +0000_
@@ -98,37 +126,16 @@ This week’s Future of TV Briefing features an interview with WPP Production gl
 
 → [https://digiday.com/future-of-tv/future-of-tv-briefing-qa-with-wpp-productions-richard-glasson-on-how-much-ai-is-really-taking-out-of-production-costs/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/future-of-tv/future-of-tv-briefing-qa-with-wpp-productions-richard-glasson-on-how-much-ai-is-really-taking-out-of-production-costs/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Marketers seeking distinctive ads mull limits of creator-led production
-_Wed, 16 Dec 2026 05:01:00 +0000_
-
-Brands are paying more for creators to produce their ads, but can they balance the hands-off approach recommended for influencers with the need for consistent, distinctive branding in creative?
-
-→ [https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Why Dentsu’s iProspect sees PMPs taking 70% of programmatic spend for some clients
-_Wed, 16 Dec 2026 05:01:00 +0000_
-
-Sell-side decisioning is starting to speed things up and Dentsu’s iProspect plans to go a lot further on it next year,
-
-→ [https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### The retail winners and losers of the U.S. housing market crisis
-_Wed, 16 Dec 2026 05:01:00 +0000_
-
-The National Association of Retailers reported that November sales of previously owned homes fell 6.2% month over month.
-
-→ [https://digiday.com/marketing/the-retail-winners-and-losers-of-the-us-housing-market-crisis/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/the-retail-winners-and-losers-of-the-us-housing-market-crisis/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### How health and wellness brands get ahead with TV during Q5
-_Tue, 15 Dec 2026 21:38:36 +0000_
-
-Partner insights from Tatari Americans head into January with hopes of experiencing love, acquiring money or even seeing a favorite sports team finally have a championship season in the new year. But health goals still top the 2027 New Year’s resolution lists for most U.S. consumers.&#160; A new study from MRI-Simmons found that 80% of [&#8230;]
-
-→ [https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
 ---
 
 ## MarTech
+
+### Salesforce stitches AI tools into Marketing Cloud. Now what?
+_Wed, 16 Dec 2026 15:09:49 +0000_
+
+Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI. The post Salesforce stitches AI tools into Marketing Cloud. Now what? appeared first on MarTech .
+
+→ [https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/](https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/)
 
 ### Which customer engagement decisions need to be in real time?
 _Wed, 16 Dec 2026 13:55:00 +0000_
@@ -157,12 +164,5 @@ _Tue, 15 Dec 2026 13:51:00 +0000_
 Discover a practical front-end, back-end workflow for building standout social campaigns faster. The post Where AI fits in social media (and where humans must lead) appeared first on MarTech .
 
 → [https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/](https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/)
-
-### Creatio brings agents into the field
-_Tue, 15 Dec 2026 13:23:00 +0000_
-
-New release brings AI Twins to Zoom, Outlook, and even CarPlay. Here's how MOps can set guardrails before agents touch live data. The post Creatio brings agents into the field appeared first on MarTech .
-
-→ [https://martech.org/creatio-brings-agents-into-the-field/](https://martech.org/creatio-brings-agents-into-the-field/)
 
 ---
