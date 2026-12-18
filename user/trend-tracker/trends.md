@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-17 09:22 UTC_
+_Päivitetty: 2026-12-18 09:15 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,13 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### The role of unique data and proprietary research in AEO
+_Thu, 17 Dec 2026 13:30:01 GMT_
+
+Companies publish research to enhance their brand reputation and attract leads. But in the answer engine era, there’s another important reason: Proprietary research provides exclusive data that can surface brands in search and AI platforms.
+
+→ [https://blog.hubspot.com/marketing/original-research-for-aeo](https://blog.hubspot.com/marketing/original-research-for-aeo)
+
 ### Why your brand is invisible in AI-generated answers
 _Wed, 16 Dec 2026 15:15:02 GMT_
 
@@ -80,16 +87,30 @@ A content team can publish the most helpful, well-optimized article about a prod
 
 → [https://blog.hubspot.com/marketing/who-owns-aeo](https://blog.hubspot.com/marketing/who-owns-aeo)
 
-### LLM citation volatility: What it tells marketers
-_Tue, 15 Dec 2026 15:05:02 GMT_
-
-LLM citation volatility occurs when answer engines cite different sources for the same question, even when the answer remains largely unchanged. For marketers tracking their brand’s visibility in answer engines, this raises an important question: Does losing a citation mean visibility is declining, or is it simply normal variation in how answer…
-
-→ [https://blog.hubspot.com/marketing/llm-citation-volatility](https://blog.hubspot.com/marketing/llm-citation-volatility)
-
 ---
 
 ## Digiday
+
+### How THC brands are pivoting following the federal hemp ban
+_Fri, 18 Dec 2026 05:01:00 +0000_
+
+Overnight, many THC beverages, gummies and edibles were pulled out of smoke shops, bodegas and even liquor stores, where the category has been growing.
+
+→ [https://digiday.com/marketing/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Omnicom Media and consultancy Credera dig into consumer shift and marketer reactions to agents
+_Fri, 18 Dec 2026 05:01:00 +0000_
+
+The research uncovers what will make consumers trust and use agents more, and guides marketers on how to transform their efforts to win those agents over.
+
+→ [https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Future of Marketing Briefing: The year in soundbites, wrapped
+_Fri, 18 Dec 2026 05:01:00 +0000_
+
+Here is the ad industry’s 2026, played back one soundbite a month. AI topped the charts. Agentic toured all year and sold almost nothing.
+
+→ [https://digiday.com/marketing/the-future-of-marketing-briefing-the-year-in-soundbites-wrapped/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/the-future-of-marketing-briefing-the-year-in-soundbites-wrapped/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ### Why Cheerios is returning to the Super Bowl after 13 years away
 _Thu, 17 Dec 2026 05:01:00 +0000_
@@ -105,30 +126,37 @@ The holdco's U.K. media agency worked with Google to mechanize video buys – th
 
 → [https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Media Briefing: Google Zero, AI licensing, consolidation – 2026 in review
-_Thu, 17 Dec 2026 05:01:00 +0000_
-
-How publishers adapted to Google Zero, AI licensing, shrinking traffic and changing advertising economics in 2026.
-
-→ [https://digiday.com/media/media-briefing-google-zero-ai-licensing-consolidation-2026-in-review/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/media-briefing-google-zero-ai-licensing-consolidation-2026-in-review/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation
-_Wed, 16 Dec 2026 14:28:59 +0000_
-
-The development brings speculation over rumors of a private equity takeover to an end.
-
-→ [https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Future of TV Briefing: Q&A with WPP Production’s Richard Glasson on how much AI is really taking out of production costs
-_Wed, 16 Dec 2026 06:12:00 +0000_
-
-This week’s Future of TV Briefing features an interview with WPP Production global CEO Richard Glasson about how much money and time the use of generative AI actually saves on campaign productions.
-
-→ [https://digiday.com/future-of-tv/future-of-tv-briefing-qa-with-wpp-productions-richard-glasson-on-how-much-ai-is-really-taking-out-of-production-costs/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/future-of-tv/future-of-tv-briefing-qa-with-wpp-productions-richard-glasson-on-how-much-ai-is-really-taking-out-of-production-costs/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
 ---
 
 ## MarTech
+
+### The latest AI-powered martech news and releases
+_Thu, 17 Dec 2026 16:21:52 +0000_
+
+Is AI's killer app an off switch? Adobe is the latest company to add one to its offerings. Now we need OpenAI and Anthropic on board. The post The latest AI-powered martech news and releases appeared first on MarTech .
+
+→ [https://martech.org/the-latest-ai-powered-martech-news-and-releases/](https://martech.org/the-latest-ai-powered-martech-news-and-releases/)
+
+### HubSpot updates: The self-updating CRM takes shape
+_Thu, 17 Dec 2026 13:43:00 +0000_
+
+The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound. The post HubSpot updates: The self-updating CRM takes shape appeared first on MarTech .
+
+→ [https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/](https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/)
+
+### ‘Dear [First Name]’ is not personalization
+_Thu, 17 Dec 2026 13:43:00 +0000_
+
+Brands must build listening infrastructure, respect buyer ethics, and deploy AI with human judgment. The post &#8216;Dear [First Name]&#8217; is not personalization appeared first on MarTech .
+
+→ [https://martech.org/dear-first-name-is-not-personalization/](https://martech.org/dear-first-name-is-not-personalization/)
+
+### AI referrals convert best, but agents still place few orders
+_Thu, 17 Dec 2026 13:03:00 +0000_
+
+Black Friday/Cyber Week shopping found some interesting trends in AI-powered buying patterns. The post AI referrals convert best, but agents still place few orders appeared first on MarTech .
+
+→ [https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders/](https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders/)
 
 ### Salesforce stitches AI tools into Marketing Cloud. Now what?
 _Wed, 16 Dec 2026 15:09:49 +0000_
@@ -136,33 +164,5 @@ _Wed, 16 Dec 2026 15:09:49 +0000_
 Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI. The post Salesforce stitches AI tools into Marketing Cloud. Now what? appeared first on MarTech .
 
 → [https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/](https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/)
-
-### Which customer engagement decisions need to be in real time?
-_Wed, 16 Dec 2026 13:55:00 +0000_
-
-Just because AI lets you respond instantly doesn't mean you should. Learn how to fix data foundations, read buying signals, and time outreach. The post Which customer engagement decisions need to be in real time? appeared first on MarTech .
-
-→ [https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time/](https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time/)
-
-### Closing the AI judgment gap in early-career marketing talent
-_Wed, 16 Dec 2026 13:33:00 +0000_
-
-AI lets new marketers produce polished work they can't yet evaluate or defend. Learn how to use code-review workflows to build real judgment. The post Closing the AI judgment gap in early-career marketing talent appeared first on MarTech .
-
-→ [https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/](https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/)
-
-### Personalization vs. relevance: What marketers get wrong
-_Wed, 16 Dec 2026 12:41:50 +0000_
-
-Personalization isn't enough anymore, it's time to think about relevance. We sit down with Alexi Hatch, CMO at Acoustic, to discuss the distinction. The post Personalization vs. relevance: What marketers get wrong appeared first on MarTech .
-
-→ [https://martech.org/personalization-vs-relevance-what-marketers-get-wrong/](https://martech.org/personalization-vs-relevance-what-marketers-get-wrong/)
-
-### Where AI fits in social media (and where humans must lead)
-_Tue, 15 Dec 2026 13:51:00 +0000_
-
-Discover a practical front-end, back-end workflow for building standout social campaigns faster. The post Where AI fits in social media (and where humans must lead) appeared first on MarTech .
-
-→ [https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/](https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/)
 
 ---
