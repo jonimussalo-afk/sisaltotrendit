@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-18 09:15 UTC_
+_Päivitetty: 2026-12-19 08:56 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -130,6 +130,27 @@ The holdco's U.K. media agency worked with Google to mechanize video buys – th
 
 ## MarTech
 
+### AI agent costs depend on the work they do and the way they do it
+_Fri, 18 Dec 2026 13:36:00 +0000_
+
+The pressure to justify AI agent spend is real, and compute costs add up fast. Here is a practical framework to forecast and govern your budget. The post AI agent costs depend on the work they do and the way they do it appeared first on MarTech .
+
+→ [https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/](https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/)
+
+### Why ad hoc creative requests slow down your marketing
+_Fri, 18 Dec 2026 13:36:00 +0000_
+
+Casual pings feel fast, but disrupt schedules and dilute creative work. A right-sized intake process helps teams deliver stronger campaigns faster. The post Why ad hoc creative requests slow down your marketing appeared first on MarTech .
+
+→ [https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/](https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/)
+
+### 6 questions to ask before setting 2027 marketing KPIs
+_Fri, 18 Dec 2026 12:19:00 +0000_
+
+Use these questions to separate success, diagnostic, and guardrail metrics that drive business outcomes. The post 6 questions to ask before setting 2027 marketing KPIs appeared first on MarTech .
+
+→ [https://martech.org/6-questions-to-ask-before-setting-2027-marketing-kpis/](https://martech.org/6-questions-to-ask-before-setting-2027-marketing-kpis/)
+
 ### The latest AI-powered martech news and releases
 _Thu, 17 Dec 2026 16:21:52 +0000_
 
@@ -143,26 +164,5 @@ _Thu, 17 Dec 2026 13:43:00 +0000_
 The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound. The post HubSpot updates: The self-updating CRM takes shape appeared first on MarTech .
 
 → [https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/](https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/)
-
-### ‘Dear [First Name]’ is not personalization
-_Thu, 17 Dec 2026 13:43:00 +0000_
-
-Brands must build listening infrastructure, respect buyer ethics, and deploy AI with human judgment. The post &#8216;Dear [First Name]&#8217; is not personalization appeared first on MarTech .
-
-→ [https://martech.org/dear-first-name-is-not-personalization/](https://martech.org/dear-first-name-is-not-personalization/)
-
-### AI referrals convert best, but agents still place few orders
-_Thu, 17 Dec 2026 13:03:00 +0000_
-
-Black Friday/Cyber Week shopping found some interesting trends in AI-powered buying patterns. The post AI referrals convert best, but agents still place few orders appeared first on MarTech .
-
-→ [https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders/](https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders/)
-
-### Salesforce stitches AI tools into Marketing Cloud. Now what?
-_Wed, 16 Dec 2026 15:09:49 +0000_
-
-Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI. The post Salesforce stitches AI tools into Marketing Cloud. Now what? appeared first on MarTech .
-
-→ [https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/](https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/)
 
 ---
