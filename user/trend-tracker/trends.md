@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-20 09:04 UTC_
+_Päivitetty: 2026-12-21 10:12 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -91,40 +91,40 @@ A content team can publish the most helpful, well-optimized article about a prod
 
 ## Digiday
 
+### Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss
+_Mon, 21 Dec 2026 05:01:00 +0000_
+
+On its Dec. 17 earnings call, the Swoosh reported strong demand for its “Vice City” collection.
+
+→ [https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Media Buying Briefing: Agency leaders predict what to expect in 2027
+_Mon, 21 Dec 2026 05:01:00 +0000_
+
+Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here are their answers.
+
+→ [https://digiday.com/media-buying/media-buying-briefing-agency-leaders-predict-what-to-expect-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/media-buying-briefing-agency-leaders-predict-what-to-expect-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### The YouTube view count change is yet another reminder to ditch vanity metrics
+_Mon, 21 Dec 2026 05:01:00 +0000_
+
+Earlier this year, YouTube changed how it counts views. CPMs dropped and the creator economy is still catching up.
+
+→ [https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Digiday Programmatic Marketing Summit December 2026 recap: As AI reshapes programmatic, the buy side wants control
+_Mon, 21 Dec 2026 05:01:00 +0000_
+
+How brands and agencies are reshaping the programmatic supply chain.
+
+→ [https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
 ### How THC brands are pivoting following the federal hemp ban
 _Fri, 18 Dec 2026 05:01:00 +0000_
 
 Overnight, many THC beverages, gummies and edibles were pulled out of smoke shops, bodegas and even liquor stores, where the category has been growing.
 
 → [https://digiday.com/marketing/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Omnicom Media and consultancy Credera dig into consumer shift and marketer reactions to agents
-_Fri, 18 Dec 2026 05:01:00 +0000_
-
-The research uncovers what will make consumers trust and use agents more, and guides marketers on how to transform their efforts to win those agents over.
-
-→ [https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Future of Marketing Briefing: The year in soundbites, wrapped
-_Fri, 18 Dec 2026 05:01:00 +0000_
-
-Here is the ad industry’s 2026, played back one soundbite a month. AI topped the charts. Agentic toured all year and sold almost nothing.
-
-→ [https://digiday.com/marketing/the-future-of-marketing-briefing-the-year-in-soundbites-wrapped/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/the-future-of-marketing-briefing-the-year-in-soundbites-wrapped/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Why Cheerios is returning to the Super Bowl after 13 years away
-_Thu, 17 Dec 2026 05:01:00 +0000_
-
-Brands like General Mills' Cheerios are returning to the Super Bowl after a long hiatus—even as scrutiny grows around sports marketing spend.
-
-→ [https://digiday.com/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Dentsu is automating YouTube campaign set-up to lay the groundwork for agentic buying
-_Thu, 17 Dec 2026 05:01:00 +0000_
-
-The holdco's U.K. media agency worked with Google to mechanize video buys – the project is a precursor to total agentic control of campaign activation.
-
-→ [https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
