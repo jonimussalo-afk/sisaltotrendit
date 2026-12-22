@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-21 10:12 UTC_
+_Päivitetty: 2026-12-22 09:54 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,27 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### Content chunking explained: Writing for AI and search
+_Mon, 21 Dec 2026 14:30:01 GMT_
+
+Content chunking is the practice of structuring a body of text into self-contained units (“chunks”) that make sense if separated from the rest of the document. And despite sounding wholly unappealing (seriously, couldn’t we have picked a better name?), it’s a skill marketers are using to make their writing easier for AI systems to extract,…
+
+→ [https://blog.hubspot.com/marketing/chunking-in-ai](https://blog.hubspot.com/marketing/chunking-in-ai)
+
+### How to recover “not provided” keywords in Google Analytics
+_Mon, 21 Dec 2026 14:25:01 GMT_
+
+Knowing which organic search terms lead potential customers to a website helps marketers create targeted content. But Google doesn’t pass that data to Google Analytics 4 (GA4). In older Universal Analytics reports, this data appeared as “(not provided)” to protect searchers’ privacy. No tool can recover all not provided keywords. However, linking…
+
+→ [https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics](https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics)
+
+### The AI search landscape marketers need to understand
+_Mon, 21 Dec 2026 14:15:01 GMT_
+
+The AI search landscape includes answer engines, AI overviews, and copilots . In a 2026 consumer survey from Fractl and Search Engine Land, 70% of consumers said their use of AI for search had increased over the past year.
+
+→ [https://blog.hubspot.com/marketing/ai-search-landscape](https://blog.hubspot.com/marketing/ai-search-landscape)
+
 ### The role of unique data and proprietary research in AEO
 _Thu, 17 Dec 2026 13:30:01 GMT_
 
@@ -66,69 +87,69 @@ A buyer asks ChatGPT to recommend the best tool in your category. The answer nam
 
 → [https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers](https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers)
 
-### How to prioritize your AEO recommendations without guessing
-_Wed, 16 Dec 2026 15:10:02 GMT_
-
-Answer engine optimization (AEO) is relatively new, but we now have enough data to stop guessing about how to prioritize AEO recommendations. Three years into this emerging field, the mountain of experiments and data has grown to back up the advice.
-
-→ [https://blog.hubspot.com/marketing/prioritize-aeo-recommendations](https://blog.hubspot.com/marketing/prioritize-aeo-recommendations)
-
-### Custom AI agents: How to build, test, and deploy them
-_Wed, 16 Dec 2026 15:05:02 GMT_
-
-Agents are now a normal part of the modern marketing landscape: HubSpot’s State of AI in Marketing Report found that 86% of marketers say their departments use AI agents. In fact, 76% of those teams have seen agent use rise in the past six months.
-
-→ [https://blog.hubspot.com/marketing/custom-ai-agents](https://blog.hubspot.com/marketing/custom-ai-agents)
-
-### Why AEO requires a holistic marketing approach
-_Tue, 15 Dec 2026 15:15:02 GMT_
-
-A content team can publish the most helpful, well-optimized article about a product, but that doesn’t mean the brand will appear when someone asks ChatGPT or another answer engine for a recommendation. And that’s exactly why AEO requires a holistic marketing approach.
-
-→ [https://blog.hubspot.com/marketing/who-owns-aeo](https://blog.hubspot.com/marketing/who-owns-aeo)
-
 ---
 
 ## Digiday
 
-### Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss
-_Mon, 21 Dec 2026 05:01:00 +0000_
+### WTF is Global Privacy Control, and why did Apple just build it into Safari
+_Tue, 22 Dec 2026 05:01:00 +0000_
 
-On its Dec. 17 earnings call, the Swoosh reported strong demand for its “Vice City” collection.
+Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.
 
-→ [https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Media Buying Briefing: Agency leaders predict what to expect in 2027
-_Mon, 21 Dec 2026 05:01:00 +0000_
+### Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?
+_Tue, 22 Dec 2026 05:01:00 +0000_
 
-Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here are their answers.
+AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel.
 
-→ [https://digiday.com/media-buying/media-buying-briefing-agency-leaders-predict-what-to-expect-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/media-buying-briefing-agency-leaders-predict-what-to-expect-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### The YouTube view count change is yet another reminder to ditch vanity metrics
-_Mon, 21 Dec 2026 05:01:00 +0000_
+### How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years
+_Tue, 22 Dec 2026 05:01:00 +0000_
 
-Earlier this year, YouTube changed how it counts views. CPMs dropped and the creator economy is still catching up.
+Von Dutch has been on a mission to shed its association with Y2K and turn it into a modern lifestyle brand.
 
-→ [https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Digiday Programmatic Marketing Summit December 2026 recap: As AI reshapes programmatic, the buy side wants control
-_Mon, 21 Dec 2026 05:01:00 +0000_
+### The 3 biggest AI decisions marketers made in 2026
+_Tue, 22 Dec 2026 05:01:00 +0000_
 
-How brands and agencies are reshaping the programmatic supply chain.
+Marketers weighed ChatGPT ads, AI visibility and agent-led media buying as 2026 shifts AI from experiment to infrastructure.
 
-→ [https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### How THC brands are pivoting following the federal hemp ban
-_Fri, 18 Dec 2026 05:01:00 +0000_
+### Advertisers are shifting from what consumers did to what households are likely to do next
+_Mon, 21 Dec 2026 18:51:02 +0000_
 
-Overnight, many THC beverages, gummies and edibles were pulled out of smoke shops, bodegas and even liquor stores, where the category has been growing.
+Evan Rutchik, president and Chief Strategy Officer, Viamedia.ai Digital advertising treats intent as something a consumer leaves behind: a click, a search, a product page viewed for a few seconds. Those traces are collected, attached to a cookie or an ID and labeled an in-market audience. The problem is timing. A behavioral signal records what…
 
-→ [https://digiday.com/marketing/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
 ## MarTech
+
+### How to prepare your stack before deploying agentic AI
+_Mon, 21 Dec 2026 13:47:00 +0000_
+
+Autonomous marketing agents require unified customer data, codified brand rules, and tiered human approvals before executing cross-system campaigns. The post How to prepare your stack before deploying agentic AI appeared first on MarTech .
+
+→ [https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/](https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/)
+
+### Why it’s time for a customer bill of rights
+_Mon, 21 Dec 2026 13:33:00 +0000_
+
+Five proposed customer rights offer a framework for holding companies accountable for their promises and measuring customer centricity. The post Why it&#8217;s time for a customer bill of rights appeared first on MarTech .
+
+→ [https://martech.org/why-its-time-for-a-customer-bill-of-rights/](https://martech.org/why-its-time-for-a-customer-bill-of-rights/)
+
+### Stop automating work you should be eliminating
+_Mon, 21 Dec 2026 13:03:00 +0000_
+
+Cheap, accessible AI tools make it tempting to automate trivial tasks and even invent new ones that deliver little business value. The post Stop automating work you should be eliminating appeared first on MarTech .
+
+→ [https://martech.org/stop-automating-work-you-should-be-eliminating/](https://martech.org/stop-automating-work-you-should-be-eliminating/)
 
 ### AI agent costs depend on the work they do and the way they do it
 _Fri, 18 Dec 2026 13:36:00 +0000_
@@ -143,26 +164,5 @@ _Fri, 18 Dec 2026 13:36:00 +0000_
 Casual pings feel fast, but disrupt schedules and dilute creative work. A right-sized intake process helps teams deliver stronger campaigns faster. The post Why ad hoc creative requests slow down your marketing appeared first on MarTech .
 
 → [https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/](https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/)
-
-### 6 questions to ask before setting 2027 marketing KPIs
-_Fri, 18 Dec 2026 12:19:00 +0000_
-
-Use these questions to separate success, diagnostic, and guardrail metrics that drive business outcomes. The post 6 questions to ask before setting 2027 marketing KPIs appeared first on MarTech .
-
-→ [https://martech.org/6-questions-to-ask-before-setting-2027-marketing-kpis/](https://martech.org/6-questions-to-ask-before-setting-2027-marketing-kpis/)
-
-### The latest AI-powered martech news and releases
-_Thu, 17 Dec 2026 16:21:52 +0000_
-
-Is AI's killer app an off switch? Adobe is the latest company to add one to its offerings. Now we need OpenAI and Anthropic on board. The post The latest AI-powered martech news and releases appeared first on MarTech .
-
-→ [https://martech.org/the-latest-ai-powered-martech-news-and-releases/](https://martech.org/the-latest-ai-powered-martech-news-and-releases/)
-
-### HubSpot updates: The self-updating CRM takes shape
-_Thu, 17 Dec 2026 13:43:00 +0000_
-
-The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound. The post HubSpot updates: The self-updating CRM takes shape appeared first on MarTech .
-
-→ [https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/](https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/)
 
 ---
