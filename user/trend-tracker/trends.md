@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-22 09:54 UTC_
+_Päivitetty: 2026-12-23 09:39 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,13 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### AI agents for CRM: What they do and how to use them
+_Tue, 22 Dec 2026 13:30:01 GMT_
+
+According to HubSpot, 78% of salespeople consider their CRM effective in enhancing sales and marketing alignment. With the steady rise of marketing automation , there’s also a shift toward deploying AI agents in CRMs.
+
+→ [https://blog.hubspot.com/marketing/ai-agents-for-crm](https://blog.hubspot.com/marketing/ai-agents-for-crm)
+
 ### Content chunking explained: Writing for AI and search
 _Mon, 21 Dec 2026 14:30:01 GMT_
 
@@ -80,55 +87,55 @@ Companies publish research to enhance their brand reputation and attract leads. 
 
 → [https://blog.hubspot.com/marketing/original-research-for-aeo](https://blog.hubspot.com/marketing/original-research-for-aeo)
 
-### Why your brand is invisible in AI-generated answers
-_Wed, 16 Dec 2026 15:15:02 GMT_
-
-A buyer asks ChatGPT to recommend the best tool in your category. The answer names three of your competitors. Your brand isn’t one of them, and most teams have no way to see that it happened.
-
-→ [https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers](https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers)
-
 ---
 
 ## Digiday
 
-### WTF is Global Privacy Control, and why did Apple just build it into Safari
-_Tue, 22 Dec 2026 05:01:00 +0000_
+### Digiday’s holiday menu: If the platforms were cocktails
+_Wed, 23 Dec 2026 05:01:00 +0000_
 
-Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.
+Shaken, stirred and served with a garnish of ad tech drama
 
-→ [https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?
-_Tue, 22 Dec 2026 05:01:00 +0000_
+### Media agency execs’ predictions on what’s going to influence them the most in 2027, part 2
+_Wed, 23 Dec 2026 05:01:00 +0000_
 
-AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel.
+Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here is a second installment of their answers.
 
-→ [https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/media-buying/media-agency-execs-predictions-on-whats-going-to-influence-them-the-most-in-2027-part-2/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/media-agency-execs-predictions-on-whats-going-to-influence-them-the-most-in-2027-part-2/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years
-_Tue, 22 Dec 2026 05:01:00 +0000_
+### Fashion’s AI shopping agents need a better brief from brands
+_Wed, 23 Dec 2026 05:01:00 +0000_
 
-Von Dutch has been on a mission to shed its association with Y2K and turn it into a modern lifestyle brand.
+A product page may describe a dress as an embroidered maxi, but that tells the assistant little about how formal it is.
 
-→ [https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### The 3 biggest AI decisions marketers made in 2026
-_Tue, 22 Dec 2026 05:01:00 +0000_
+### What marketers need to know about messaging as a media channel
+_Tue, 22 Dec 2026 20:09:16 +0000_
 
-Marketers weighed ChatGPT ads, AI visibility and agent-led media buying as 2026 shifts AI from experiment to infrastructure.
+Partner insights from Snap Inc. Social media has traditionally centered on public-facing feeds, video and creator content. However, consumers are increasingly using social platforms for private conversations — and that has major implications for how advertisers reach audiences. Fifty-three percent of U.S. Gen Zers use social media primarily for…
 
-→ [https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Advertisers are shifting from what consumers did to what households are likely to do next
-_Mon, 21 Dec 2026 18:51:02 +0000_
+### How experiential marketing is creating new engagement opportunities for pharma brands
+_Tue, 22 Dec 2026 19:38:32 +0000_
 
-Evan Rutchik, president and Chief Strategy Officer, Viamedia.ai Digital advertising treats intent as something a consumer leaves behind: a click, a search, a product page viewed for a few seconds. Those traces are collected, attached to a cookie or an ID and labeled an in-market audience. The problem is timing. A behavioral signal records what…
+Partner insights from CMI Media Group As audiences seek more meaningful connections beyond their screens, brands are exploring new ways to show up in the real-world moments that inspire and energize consumers. However, experiential marketing has often been overlooked as a way for pharmaceutical brands to connect with patients and caregivers.&#160;…
 
-→ [https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+→ [https://digiday.com/sponsored/how-experiential-marketing-is-creating-new-engagement-opportunities-for-pharma-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/how-experiential-marketing-is-creating-new-engagement-opportunities-for-pharma-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
 ## MarTech
+
+### Why AI is making your GA4 traffic reports look wrong
+_Tue, 22 Dec 2026 13:38:00 +0000_
+
+Your direct traffic may not be as direct as you think. Uncover attribution blind spots and rethink how you measure customer acquisition. The post Why AI is making your GA4 traffic reports look wrong appeared first on MarTech .
+
+→ [https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/](https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/)
 
 ### How to prepare your stack before deploying agentic AI
 _Mon, 21 Dec 2026 13:47:00 +0000_
@@ -157,12 +164,5 @@ _Fri, 18 Dec 2026 13:36:00 +0000_
 The pressure to justify AI agent spend is real, and compute costs add up fast. Here is a practical framework to forecast and govern your budget. The post AI agent costs depend on the work they do and the way they do it appeared first on MarTech .
 
 → [https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/](https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/)
-
-### Why ad hoc creative requests slow down your marketing
-_Fri, 18 Dec 2026 13:36:00 +0000_
-
-Casual pings feel fast, but disrupt schedules and dilute creative work. A right-sized intake process helps teams deliver stronger campaigns faster. The post Why ad hoc creative requests slow down your marketing appeared first on MarTech .
-
-→ [https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/](https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/)
 
 ---
