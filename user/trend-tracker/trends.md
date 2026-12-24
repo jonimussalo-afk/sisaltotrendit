@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-23 09:39 UTC_
+_Päivitetty: 2026-12-24 09:55 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,20 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### How campaign management improves marketing ROI
+_Thu, 24 Dec 2026 01:35:02 GMT_
+
+When leadership asks which marketing campaigns deserve more funding, marketers need to account for more than clicks and leads. They need to know what each campaign costs and what it contributes to the business. Campaign management helps improve marketing ROI by connecting campaign objectives and performance data. Marketers can then identify…
+
+→ [https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi](https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi)
+
+### Streamline marketing operations workflows in HubSpot
+_Thu, 24 Dec 2026 01:15:01 GMT_
+
+Repeatable workflows are what make marketing campaigns run reliably. Without them, campaign requests arrive in Slack threads, assets sit in shared drives, and leads reach sales without the context needed to follow up.
+
+→ [https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows](https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows)
+
 ### AI agents for CRM: What they do and how to use them
 _Tue, 22 Dec 2026 13:30:01 GMT_
 
@@ -73,23 +87,37 @@ Knowing which organic search terms lead potential customers to a website helps m
 
 → [https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics](https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics)
 
-### The AI search landscape marketers need to understand
-_Mon, 21 Dec 2026 14:15:01 GMT_
-
-The AI search landscape includes answer engines, AI overviews, and copilots . In a 2026 consumer survey from Fractl and Search Engine Land, 70% of consumers said their use of AI for search had increased over the past year.
-
-→ [https://blog.hubspot.com/marketing/ai-search-landscape](https://blog.hubspot.com/marketing/ai-search-landscape)
-
-### The role of unique data and proprietary research in AEO
-_Thu, 17 Dec 2026 13:30:01 GMT_
-
-Companies publish research to enhance their brand reputation and attract leads. But in the answer engine era, there’s another important reason: Proprietary research provides exclusive data that can surface brands in search and AI platforms.
-
-→ [https://blog.hubspot.com/marketing/original-research-for-aeo](https://blog.hubspot.com/marketing/original-research-for-aeo)
-
 ---
 
 ## Digiday
+
+### Digiday’s guide to what’s in and out for publishers in 2027
+_Thu, 24 Dec 2026 05:01:00 +0000_
+
+2026 was the year Google Zero went from publisher bogeyman to planning assumption. Here’s Digiday’s guide to what’s in and out for publishers in 2027.
+
+→ [https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Digiday+ Research: How content formats shape creator campaign performance
+_Thu, 24 Dec 2026 05:01:00 +0000_
+
+Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies.
+
+→ [https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### The creator economy’s winners and losers of 2026
+_Thu, 24 Dec 2026 05:01:00 +0000_
+
+TikTok Shop, creators as broadcast channels, transactional content, AI slop; where does it fall on the creator economy success scale?
+
+→ [https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### How Wendy’s and Asics drove full-funnel outcomes with Sponsored Snaps
+_Wed, 23 Dec 2026 15:14:24 +0000_
+
+Partner insights from Snap, Inc. As consumers spend more time communicating through private messages on social media, platforms are beginning to introduce advertising into spaces traditionally reserved for conversations between friends and family. In-message advertising complements existing social placements by giving brands another way to connect…
+
+→ [https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ### Digiday’s holiday menu: If the platforms were cocktails
 _Wed, 23 Dec 2026 05:01:00 +0000_
@@ -98,37 +126,23 @@ Shaken, stirred and served with a garnish of ad tech drama
 
 → [https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
-### Media agency execs’ predictions on what’s going to influence them the most in 2027, part 2
-_Wed, 23 Dec 2026 05:01:00 +0000_
-
-Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here is a second installment of their answers.
-
-→ [https://digiday.com/media-buying/media-agency-execs-predictions-on-whats-going-to-influence-them-the-most-in-2027-part-2/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/media-agency-execs-predictions-on-whats-going-to-influence-them-the-most-in-2027-part-2/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Fashion’s AI shopping agents need a better brief from brands
-_Wed, 23 Dec 2026 05:01:00 +0000_
-
-A product page may describe a dress as an embroidered maxi, but that tells the assistant little about how formal it is.
-
-→ [https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### What marketers need to know about messaging as a media channel
-_Tue, 22 Dec 2026 20:09:16 +0000_
-
-Partner insights from Snap Inc. Social media has traditionally centered on public-facing feeds, video and creator content. However, consumers are increasingly using social platforms for private conversations — and that has major implications for how advertisers reach audiences. Fifty-three percent of U.S. Gen Zers use social media primarily for…
-
-→ [https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### How experiential marketing is creating new engagement opportunities for pharma brands
-_Tue, 22 Dec 2026 19:38:32 +0000_
-
-Partner insights from CMI Media Group As audiences seek more meaningful connections beyond their screens, brands are exploring new ways to show up in the real-world moments that inspire and energize consumers. However, experiential marketing has often been overlooked as a way for pharmaceutical brands to connect with patients and caregivers.&#160;…
-
-→ [https://digiday.com/sponsored/how-experiential-marketing-is-creating-new-engagement-opportunities-for-pharma-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/how-experiential-marketing-is-creating-new-engagement-opportunities-for-pharma-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
 ---
 
 ## MarTech
+
+### Where should your next marketing dollar go?
+_Wed, 23 Dec 2026 13:38:00 +0000_
+
+Look beyond historical channel performance to identify where additional marketing spending can unlock growth. The post Where should your next marketing dollar go? appeared first on MarTech .
+
+→ [https://martech.org/where-should-your-next-marketing-dollar-go/](https://martech.org/where-should-your-next-marketing-dollar-go/)
+
+### 3 predictions for brand marketing in 2027
+_Wed, 23 Dec 2026 13:16:00 +0000_
+
+AI-assisted buying could reshape how brands manage their reputations, measure visibility, and position themselves against competitors. The post 3 predictions for brand marketing in 2027 appeared first on MarTech .
+
+→ [https://martech.org/3-predictions-for-brand-marketing-in-2027/](https://martech.org/3-predictions-for-brand-marketing-in-2027/)
 
 ### Why AI is making your GA4 traffic reports look wrong
 _Tue, 22 Dec 2026 13:38:00 +0000_
@@ -150,19 +164,5 @@ _Mon, 21 Dec 2026 13:33:00 +0000_
 Five proposed customer rights offer a framework for holding companies accountable for their promises and measuring customer centricity. The post Why it&#8217;s time for a customer bill of rights appeared first on MarTech .
 
 → [https://martech.org/why-its-time-for-a-customer-bill-of-rights/](https://martech.org/why-its-time-for-a-customer-bill-of-rights/)
-
-### Stop automating work you should be eliminating
-_Mon, 21 Dec 2026 13:03:00 +0000_
-
-Cheap, accessible AI tools make it tempting to automate trivial tasks and even invent new ones that deliver little business value. The post Stop automating work you should be eliminating appeared first on MarTech .
-
-→ [https://martech.org/stop-automating-work-you-should-be-eliminating/](https://martech.org/stop-automating-work-you-should-be-eliminating/)
-
-### AI agent costs depend on the work they do and the way they do it
-_Fri, 18 Dec 2026 13:36:00 +0000_
-
-The pressure to justify AI agent spend is real, and compute costs add up fast. Here is a practical framework to forecast and govern your budget. The post AI agent costs depend on the work they do and the way they do it appeared first on MarTech .
-
-→ [https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/](https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/)
 
 ---
