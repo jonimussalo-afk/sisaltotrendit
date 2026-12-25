@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-24 09:55 UTC_
+_Päivitetty: 2026-12-25 09:58 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -91,6 +91,20 @@ Knowing which organic search terms lead potential customers to a website helps m
 
 ## Digiday
 
+### As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027
+_Fri, 25 Dec 2026 05:01:00 +0000_
+
+Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist.
+
+→ [https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### The creator economy’s 2027 hot takes: less engagement, more creativity and longer-form storytelling
+_Fri, 25 Dec 2026 05:01:00 +0000_
+
+What do creator economy leaders predict will happen in 2027, from infrastructure to measurement to AI?
+
+→ [https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
 ### Digiday’s guide to what’s in and out for publishers in 2027
 _Thu, 24 Dec 2026 05:01:00 +0000_
 
@@ -98,33 +112,19 @@ _Thu, 24 Dec 2026 05:01:00 +0000_
 
 → [https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
+### TikTok Shop looks back on 2026 and sees creators everywhere
+_Thu, 24 Dec 2026 05:01:00 +0000_
+
+As AI agents threaten to reshape online shopping, TikTok Shop is betting that creators, livestreams and human connection will remain central to how people discover and buy products.
+
+→ [https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
 ### Digiday+ Research: How content formats shape creator campaign performance
 _Thu, 24 Dec 2026 05:01:00 +0000_
 
 Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies.
 
 → [https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### The creator economy’s winners and losers of 2026
-_Thu, 24 Dec 2026 05:01:00 +0000_
-
-TikTok Shop, creators as broadcast channels, transactional content, AI slop; where does it fall on the creator economy success scale?
-
-→ [https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### How Wendy’s and Asics drove full-funnel outcomes with Sponsored Snaps
-_Wed, 23 Dec 2026 15:14:24 +0000_
-
-Partner insights from Snap, Inc. As consumers spend more time communicating through private messages on social media, platforms are beginning to introduce advertising into spaces traditionally reserved for conversations between friends and family. In-message advertising complements existing social placements by giving brands another way to connect…
-
-→ [https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Digiday’s holiday menu: If the platforms were cocktails
-_Wed, 23 Dec 2026 05:01:00 +0000_
-
-Shaken, stirred and served with a garnish of ad tech drama
-
-→ [https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
