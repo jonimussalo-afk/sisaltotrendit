@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-27 09:54 UTC_
+_Päivitetty: 2026-12-28 10:57 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -91,6 +91,20 @@ Knowing which organic search terms lead potential customers to a website helps m
 
 ## Digiday
 
+### A timeline of the major deals between publishers and AI tech companies in 2026
+_Mon, 28 Dec 2026 05:01:00 +0000_
+
+Here’s a list of all the major deals signed between publishers and AI tech companies in 2026, as commercial relationships expanded.
+
+→ [https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Publicis investment vet John Muszynski finally goes on the record before stepping down
+_Mon, 28 Dec 2026 05:01:00 +0000_
+
+The veteran media buyer shares his thoughts on the changing nature of investment, and what's not changed over 40 years.
+
+→ [https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
 ### As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027
 _Fri, 25 Dec 2026 05:01:00 +0000_
 
@@ -111,20 +125,6 @@ _Thu, 24 Dec 2026 05:01:00 +0000_
 2026 was the year Google Zero went from publisher bogeyman to planning assumption. Here’s Digiday’s guide to what’s in and out for publishers in 2027.
 
 → [https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### TikTok Shop looks back on 2026 and sees creators everywhere
-_Thu, 24 Dec 2026 05:01:00 +0000_
-
-As AI agents threaten to reshape online shopping, TikTok Shop is betting that creators, livestreams and human connection will remain central to how people discover and buy products.
-
-→ [https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Digiday+ Research: How content formats shape creator campaign performance
-_Thu, 24 Dec 2026 05:01:00 +0000_
-
-Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies.
-
-→ [https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
