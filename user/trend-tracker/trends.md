@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-28 10:57 UTC_
+_Päivitetty: 2026-12-29 10:32 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,20 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### How to build AI agents without coding
+_Mon, 28 Dec 2026 14:10:02 GMT_
+
+If building an AI agent sounds like something only a developer does, I get it. The phrase brings to mind code editors and API keys, not content calendars and support tickets.
+
+→ [https://blog.hubspot.com/marketing/build-ai-agents-without-coding](https://blog.hubspot.com/marketing/build-ai-agents-without-coding)
+
+### 7 email automation workflows to set up in HubSpot
+_Mon, 28 Dec 2026 13:50:01 GMT_
+
+Follow-up slips when it depends on someone remembering. A lead fills out a form on Friday, a rep plans to reach out on Monday, and by Wednesday the moment has passed.
+
+→ [https://blog.hubspot.com/marketing/email-automation-workflows](https://blog.hubspot.com/marketing/email-automation-workflows)
+
 ### How campaign management improves marketing ROI
 _Thu, 24 Dec 2026 01:35:02 GMT_
 
@@ -73,23 +87,23 @@ According to HubSpot, 78% of salespeople consider their CRM effective in enhanci
 
 → [https://blog.hubspot.com/marketing/ai-agents-for-crm](https://blog.hubspot.com/marketing/ai-agents-for-crm)
 
-### Content chunking explained: Writing for AI and search
-_Mon, 21 Dec 2026 14:30:01 GMT_
-
-Content chunking is the practice of structuring a body of text into self-contained units (“chunks”) that make sense if separated from the rest of the document. And despite sounding wholly unappealing (seriously, couldn’t we have picked a better name?), it’s a skill marketers are using to make their writing easier for AI systems to extract,…
-
-→ [https://blog.hubspot.com/marketing/chunking-in-ai](https://blog.hubspot.com/marketing/chunking-in-ai)
-
-### How to recover “not provided” keywords in Google Analytics
-_Mon, 21 Dec 2026 14:25:01 GMT_
-
-Knowing which organic search terms lead potential customers to a website helps marketers create targeted content. But Google doesn’t pass that data to Google Analytics 4 (GA4). In older Universal Analytics reports, this data appeared as “(not provided)” to protect searchers’ privacy. No tool can recover all not provided keywords. However, linking…
-
-→ [https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics](https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics)
-
 ---
 
 ## Digiday
+
+### Here are the biggest moments in AI for publishers across 2026
+_Tue, 29 Dec 2026 05:01:00 +0000_
+
+From AI licensing deals to Google search changes, these were the biggest moments that reshaped publishers’ relationship with AI in 2026.
+
+→ [https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### With tech as an equalizer, how will independent agencies compete with holdcos in 2027?
+_Tue, 29 Dec 2026 05:01:00 +0000_
+
+Independent media agencies have multiple avenues to hold their ground, or maybe even gain ground, on holdcos. Will they eventually end up hurting each other?
+
+→ [https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ### A timeline of the major deals between publishers and AI tech companies in 2026
 _Mon, 28 Dec 2026 05:01:00 +0000_
@@ -111,20 +125,6 @@ _Fri, 25 Dec 2026 05:01:00 +0000_
 Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist.
 
 → [https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### The creator economy’s 2027 hot takes: less engagement, more creativity and longer-form storytelling
-_Fri, 25 Dec 2026 05:01:00 +0000_
-
-What do creator economy leaders predict will happen in 2027, from infrastructure to measurement to AI?
-
-→ [https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Digiday’s guide to what’s in and out for publishers in 2027
-_Thu, 24 Dec 2026 05:01:00 +0000_
-
-2026 was the year Google Zero went from publisher bogeyman to planning assumption. Here’s Digiday’s guide to what’s in and out for publishers in 2027.
-
-→ [https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
