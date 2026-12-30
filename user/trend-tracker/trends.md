@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-29 10:32 UTC_
+_Päivitetty: 2026-12-30 10:24 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,20 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### How audience segmentation improves campaign results
+_Tue, 29 Dec 2026 13:30:01 GMT_
+
+Audience segmentation improves campaign performance by grouping contacts who share traits or behaviors, so that each group receives a message, offer, and timing tailored to its needs. Better audience fit sharpens every downstream campaign decision (channels, landing pages, and follow-ups) and gives marketing teams a cleaner way to prove what…
+
+→ [https://blog.hubspot.com/marketing/audience-segmentation-campaign-performance](https://blog.hubspot.com/marketing/audience-segmentation-campaign-performance)
+
+### AI traffic attribution: How to measure what analytics miss
+_Tue, 29 Dec 2026 13:30:01 GMT_
+
+AI traffic attribution is a reporting trap for marketers. Across 97 B2B and lead-generation websites, just 0.5% of 28.9 million sessions had an identifiable AI source in Orbit Media’s 2026 AI conversion rate research. Yet those visitors converted into high-intent leads at roughly three times the rate of organic search visitors in the pooled…
+
+→ [https://blog.hubspot.com/marketing/ai-traffic-attribution](https://blog.hubspot.com/marketing/ai-traffic-attribution)
+
 ### How to build AI agents without coding
 _Mon, 28 Dec 2026 14:10:02 GMT_
 
@@ -73,23 +87,23 @@ When leadership asks which marketing campaigns deserve more funding, marketers n
 
 → [https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi](https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi)
 
-### Streamline marketing operations workflows in HubSpot
-_Thu, 24 Dec 2026 01:15:01 GMT_
-
-Repeatable workflows are what make marketing campaigns run reliably. Without them, campaign requests arrive in Slack threads, assets sit in shared drives, and leads reach sales without the context needed to follow up.
-
-→ [https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows](https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows)
-
-### AI agents for CRM: What they do and how to use them
-_Tue, 22 Dec 2026 13:30:01 GMT_
-
-According to HubSpot, 78% of salespeople consider their CRM effective in enhancing sales and marketing alignment. With the steady rise of marketing automation , there’s also a shift toward deploying AI agents in CRMs.
-
-→ [https://blog.hubspot.com/marketing/ai-agents-for-crm](https://blog.hubspot.com/marketing/ai-agents-for-crm)
-
 ---
 
 ## Digiday
+
+### OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future
+_Wed, 30 Dec 2026 05:01:00 +0000_
+
+Companies like Profound enjoyed rapid growth as marketers sought answers to zero-click performance. Can they remain necessary?
+
+→ [https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### In 2027, the creator economy will redraw lines around AI
+_Wed, 30 Dec 2026 05:01:00 +0000_
+
+The creator economy is poised to reassess its relationship to generative AI in 2027, moving away from creation and more towards operation.
+
+→ [https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ### Here are the biggest moments in AI for publishers across 2026
 _Tue, 29 Dec 2026 05:01:00 +0000_
@@ -111,20 +125,6 @@ _Mon, 28 Dec 2026 05:01:00 +0000_
 Here’s a list of all the major deals signed between publishers and AI tech companies in 2026, as commercial relationships expanded.
 
 → [https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Publicis investment vet John Muszynski finally goes on the record before stepping down
-_Mon, 28 Dec 2026 05:01:00 +0000_
-
-The veteran media buyer shares his thoughts on the changing nature of investment, and what's not changed over 40 years.
-
-→ [https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027
-_Fri, 25 Dec 2026 05:01:00 +0000_
-
-Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist.
-
-→ [https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
