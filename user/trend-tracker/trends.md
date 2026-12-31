@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-30 10:24 UTC_
+_Päivitetty: 2026-12-31 10:20 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -52,6 +52,20 @@ SEO, GEO ja AEO: mikä näissä on samaa, mikä aidosti uutta ja miten mittaat h
 
 ## HubSpot Marketing Blog
 
+### Model Context Protocol: How it connects AI to your CRM
+_Wed, 30 Dec 2026 14:50:02 GMT_
+
+Model Context Protocol (MCP) is an open standard that connects AI assistants to approved tools and data sources, such as customer relationship management (CRM) software. Instead of copying CRM data into a chat, a marketer can ask an AI assistant to retrieve information or make supported changes within its granted permissions.
+
+→ [https://blog.hubspot.com/marketing/model-context-protocol](https://blog.hubspot.com/marketing/model-context-protocol)
+
+### How to measure ChatGPT referral traffic in HubSpot
+_Wed, 30 Dec 2026 14:35:02 GMT_
+
+HubSpot lets marketers measure ChatGPT referral traffic by identifying visits from the answer engine. On eligible plans, attribution reporting can also help marketers connect tracked interactions to contacts, deals, and revenue.
+
+→ [https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic](https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic)
+
 ### How audience segmentation improves campaign results
 _Tue, 29 Dec 2026 13:30:01 GMT_
 
@@ -73,23 +87,23 @@ If building an AI agent sounds like something only a developer does, I get it. T
 
 → [https://blog.hubspot.com/marketing/build-ai-agents-without-coding](https://blog.hubspot.com/marketing/build-ai-agents-without-coding)
 
-### 7 email automation workflows to set up in HubSpot
-_Mon, 28 Dec 2026 13:50:01 GMT_
-
-Follow-up slips when it depends on someone remembering. A lead fills out a form on Friday, a rep plans to reach out on Monday, and by Wednesday the moment has passed.
-
-→ [https://blog.hubspot.com/marketing/email-automation-workflows](https://blog.hubspot.com/marketing/email-automation-workflows)
-
-### How campaign management improves marketing ROI
-_Thu, 24 Dec 2026 01:35:02 GMT_
-
-When leadership asks which marketing campaigns deserve more funding, marketers need to account for more than clicks and leads. They need to know what each campaign costs and what it contributes to the business. Campaign management helps improve marketing ROI by connecting campaign objectives and performance data. Marketers can then identify…
-
-→ [https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi](https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi)
-
 ---
 
 ## Digiday
+
+### How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon
+_Thu, 31 Dec 2026 05:01:00 +0000_
+
+2026 was a year of multibillion dollar takeovers, legal clashes and continued government probes.
+
+→ [https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Why 2026 was the year of branded entertainment
+_Thu, 31 Dec 2026 05:01:00 +0000_
+
+Brands chased attention in 2026 with podcasts, micro-series and films as ads lost punch and AI reshaped discovery.
+
+→ [https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ### OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future
 _Wed, 30 Dec 2026 05:01:00 +0000_
@@ -111,20 +125,6 @@ _Tue, 29 Dec 2026 05:01:00 +0000_
 From AI licensing deals to Google search changes, these were the biggest moments that reshaped publishers’ relationship with AI in 2026.
 
 → [https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### With tech as an equalizer, how will independent agencies compete with holdcos in 2027?
-_Tue, 29 Dec 2026 05:01:00 +0000_
-
-Independent media agencies have multiple avenues to hold their ground, or maybe even gain ground, on holdcos. Will they eventually end up hurting each other?
-
-→ [https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### A timeline of the major deals between publishers and AI tech companies in 2026
-_Mon, 28 Dec 2026 05:01:00 +0000_
-
-Here’s a list of all the major deals signed between publishers and AI tech companies in 2026, as commercial relationships expanded.
-
-→ [https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
