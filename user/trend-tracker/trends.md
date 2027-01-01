@@ -1,6 +1,6 @@
 # Sisältömarkkinoinnin trendit
 
-_Päivitetty: 2026-12-31 10:20 UTC_
+_Päivitetty: 2027-01-01 10:46 UTC_
 
 > Tämä tiedosto generoidaan automaattisesti joka yö GitHub Actionsin kautta.
 > Älä muokkaa käsin — muutokset ylikirjoitetaan.
@@ -91,6 +91,20 @@ If building an AI agent sounds like something only a developer does, I get it. T
 
 ## Digiday
 
+### From agent ads to human loyalty: Publishers make their 2027 bold calls
+_Fri, 01 Jan 2027 05:01:00 +0000_
+
+C-suite execs at WSJ, USA Today, Time, The Economist, The Guardian and more give their bold calls for 2027.
+
+→ [https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
+### Why indie agencies are handing over their operation to AI agents
+_Fri, 01 Jan 2027 05:01:00 +0000_
+
+Smaller marketing agencies are throwing caution to the wind, by using AI agents to scale up their client rosters.
+
+→ [https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
+
 ### How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon
 _Thu, 31 Dec 2026 05:01:00 +0000_
 
@@ -111,20 +125,6 @@ _Wed, 30 Dec 2026 05:01:00 +0000_
 Companies like Profound enjoyed rapid growth as marketers sought answers to zero-click performance. Can they remain necessary?
 
 → [https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### In 2027, the creator economy will redraw lines around AI
-_Wed, 30 Dec 2026 05:01:00 +0000_
-
-The creator economy is poised to reassess its relationship to generative AI in 2027, moving away from creation and more towards operation.
-
-→ [https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
-
-### Here are the biggest moments in AI for publishers across 2026
-_Tue, 29 Dec 2026 05:01:00 +0000_
-
-From AI licensing deals to Google search changes, these were the biggest moments that reshaped publishers’ relationship with AI in 2026.
-
-→ [https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss](https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss)
 
 ---
 
